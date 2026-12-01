@@ -1,0 +1,507 @@
+{
+  "schemaVersion": "1.0",
+  "dataset": "skenario-percakapan",
+  "language": "id",
+  "sourceNotes": [
+    "Sepuluh simulasi situasi sehari-hari untuk pemula; pilihan respons mengarah ke simpul yang tersedia dan simpul akhir mengakhiri percakapan.",
+    "Skenario yang ditambahkan pada dataset menyertakan bacaan kana pada dialog dan pilihan; skenario warisan mempertahankan bentuk kompatibel sebelumnya."
+  ],
+  "scenarios": [
+    {
+      "id": "tiket",
+      "title": "Membeli tiket",
+      "location": "Loket stasiun",
+      "start": "greeting",
+      "nodes": {
+        "greeting": {
+          "speaker": "駅員 · Petugas",
+          "japanese": "いらっしゃいませ。どちらまでですか。",
+          "romaji": "Irasshaimase. Dochira made desu ka?",
+          "meaning": "Selamat datang. Mau pergi ke mana?",
+          "choices": [
+            {
+              "japanese": "東京まで一枚お願いします。",
+              "romaji": "Tōkyō made ichimai onegaishimasu.",
+              "meaning": "Satu tiket ke Tokyo, tolong.",
+              "next": "destination"
+            },
+            {
+              "japanese": "京都まで二枚ください。",
+              "romaji": "Kyouto made nimai kudasai.",
+              "meaning": "Dua tiket ke Kyoto, tolong.",
+              "next": "destination",
+              "furigana": "きょうとまでにまいください。"
+            }
+          ]
+        },
+        "destination": {
+          "speaker": "駅員 · Petugas",
+          "japanese": "片道ですか、往復ですか。",
+          "romaji": "Katamichi desu ka, ōfuku desu ka?",
+          "meaning": "Sekali jalan atau pulang-pergi?",
+          "choices": [
+            {
+              "japanese": "片道でお願いします。",
+              "romaji": "Katamichi de onegaishimasu.",
+              "meaning": "Sekali jalan, tolong.",
+              "next": "oneway"
+            },
+            {
+              "japanese": "往復でお願いします。",
+              "romaji": "Ōfuku de onegaishimasu.",
+              "meaning": "Pulang-pergi, tolong.",
+              "next": "return"
+            }
+          ]
+        },
+        "oneway": {
+          "speaker": "駅員 · Petugas",
+          "japanese": "かしこまりました。片道切符ですね。",
+          "romaji": "Kashikomarimashita. Katamichi kippu desu ne.",
+          "meaning": "Baik. Tiket sekali jalan, ya.",
+          "choices": []
+        },
+        "return": {
+          "speaker": "駅員 · Petugas",
+          "japanese": "かしこまりました。往復切符ですね。",
+          "romaji": "Kashikomarimashita. Ōfuku kippu desu ne.",
+          "meaning": "Baik. Tiket pulang-pergi, ya.",
+          "choices": []
+        }
+      }
+    },
+    {
+      "id": "makanan",
+      "title": "Memesan makanan",
+      "location": "Restoran",
+      "start": "order",
+      "nodes": {
+        "order": {
+          "speaker": "店員 · Pelayan",
+          "japanese": "いらっしゃいませ。ご注文は。",
+          "romaji": "Irasshaimase. Go-chūmon wa?",
+          "meaning": "Selamat datang. Mau pesan apa?",
+          "choices": [
+            {
+              "japanese": "ラーメンを一つお願いします。",
+              "romaji": "Rāmen o hitotsu onegaishimasu.",
+              "meaning": "Satu ramen, tolong.",
+              "next": "drink"
+            },
+            {
+              "japanese": "すしを二人前ください。",
+              "romaji": "Sushi o nininmae kudasai.",
+              "meaning": "Dua porsi sushi, tolong.",
+              "next": "drink"
+            }
+          ]
+        },
+        "drink": {
+          "speaker": "店員 · Pelayan",
+          "japanese": "お飲み物はいかがですか。",
+          "romaji": "O-nomimono wa ikaga desu ka?",
+          "meaning": "Bagaimana dengan minumannya?",
+          "choices": [
+            {
+              "japanese": "お水をお願いします。",
+              "romaji": "O-mizu o onegaishimasu.",
+              "meaning": "Air putih, tolong.",
+              "next": "serve"
+            },
+            {
+              "japanese": "いいえ、大丈夫です。",
+              "romaji": "Īe, daijōbu desu.",
+              "meaning": "Tidak, tidak perlu.",
+              "next": "serve"
+            }
+          ]
+        },
+        "serve": {
+          "speaker": "店員 · Pelayan",
+          "japanese": "かしこまりました。少々お待ちください。",
+          "romaji": "Kashikomarimashita. Shōshō o-machi kudasai.",
+          "meaning": "Baik. Mohon tunggu sebentar.",
+          "choices": []
+        }
+      }
+    },
+    {
+      "id": "arah",
+      "title": "Bertanya arah",
+      "location": "Jalan dekat stasiun",
+      "start": "help",
+      "nodes": {
+        "help": {
+          "speaker": "通行人 · Pejalan kaki",
+          "japanese": "はい、なんですか。",
+          "romaji": "Hai, nan desu ka?",
+          "meaning": "Ya, ada perlu apa?",
+          "choices": [
+            {
+              "japanese": "すみません、駅はどこですか。",
+              "romaji": "Sumimasen, eki wa doko desu ka?",
+              "meaning": "Permisi, stasiun ada di mana?",
+              "next": "direction"
+            },
+            {
+              "japanese": "バス停はどこですか。",
+              "romaji": "Basu-tei wa doko desu ka?",
+              "meaning": "Halte bus ada di mana?",
+              "next": "bus"
+            }
+          ]
+        },
+        "direction": {
+          "speaker": "通行人 · Pejalan kaki",
+          "japanese": "この道をまっすぐ行って、右です。",
+          "romaji": "Kono michi o massugu itte, migi desu.",
+          "meaning": "Ikuti jalan ini lurus, lalu belok kanan.",
+          "choices": []
+        },
+        "bus": {
+          "speaker": "通行人 · Pejalan kaki",
+          "japanese": "あの信号を左に曲がると、すぐです。",
+          "romaji": "Ano shingō o hidari ni magaru to, sugu desu.",
+          "meaning": "Belok kiri di lampu lalu lintas itu; halte ada dekat sana.",
+          "choices": []
+        }
+      }
+    },
+    {
+      "id": "hotel",
+      "title": "Check-in hotel",
+      "location": "Resepsionis hotel",
+      "level": "N5",
+      "start": "start",
+      "nodes": {
+        "start": {
+          "speaker": "フロント · Resepsionis",
+          "japanese": "ご予約のお名前をお願いします。",
+          "furigana": "ごよやくのおなまえをおねがいします。",
+          "romaji": "Go-yoyaku no onamae o onegaishimasu.",
+          "meaning": "Tolong sebutkan nama reservasi.",
+          "choices": [
+            {
+              "japanese": "田中です。",
+              "furigana": "たなかです。",
+              "romaji": "Tanaka desu.",
+              "meaning": "Nama saya Tanaka.",
+              "next": "end0"
+            },
+            {
+              "japanese": "予約していません。今晩泊まれますか。",
+              "furigana": "よやくしていません。こんばんとまれますか。",
+              "romaji": "Yoyaku shite imasen. Konban tomaremasu ka?",
+              "meaning": "Saya belum memesan. Apakah ada kamar malam ini?",
+              "next": "end1"
+            }
+          ]
+        },
+        "end0": {
+          "speaker": "フロント · Resepsionis",
+          "japanese": "田中様ですね。パスポートをお願いします。",
+          "furigana": "たなかさまですね。ぱすぽーとをおねがいします。",
+          "romaji": "Tanaka-sama desu ne. Pasupooto o onegaishimasu.",
+          "meaning": "Atas nama Tanaka, ya. Tolong tunjukkan paspor.",
+          "choices": []
+        },
+        "end1": {
+          "speaker": "フロント · Resepsionis",
+          "japanese": "はい、シングルの部屋がございます。",
+          "furigana": "はい、しんぐるのへやがございます。",
+          "romaji": "Hai, shinguru no heya ga gozaimasu.",
+          "meaning": "Ya, tersedia kamar single.",
+          "choices": []
+        }
+      }
+    },
+    {
+      "id": "konbini",
+      "title": "Belanja di konbini",
+      "location": "Kasir minimarket",
+      "level": "N5",
+      "start": "start",
+      "nodes": {
+        "start": {
+          "speaker": "店員 · Kasir",
+          "japanese": "袋はご利用ですか。",
+          "furigana": "ふくろはごりようですか。",
+          "romaji": "Fukuro wa go-riyou desu ka?",
+          "meaning": "Apakah Anda perlu kantong?",
+          "choices": [
+            {
+              "japanese": "はい、一枚お願いします。",
+              "furigana": "はい、いちまいおねがいします。",
+              "romaji": "Hai, ichimai onegaishimasu.",
+              "meaning": "Ya, satu kantong, tolong.",
+              "next": "end0"
+            },
+            {
+              "japanese": "いいえ、大丈夫です。",
+              "furigana": "いいえ、だいじょうぶです。",
+              "romaji": "Iie, daijoubu desu.",
+              "meaning": "Tidak, tidak perlu.",
+              "next": "end1"
+            }
+          ]
+        },
+        "end0": {
+          "speaker": "店員 · Kasir",
+          "japanese": "かしこまりました。お会計は五百円です。",
+          "furigana": "かしこまりました。おかいけいはごひゃくえんです。",
+          "romaji": "Kashikomarimashita. O-kaikei wa gohyaku-en desu.",
+          "meaning": "Baik. Totalnya 500 yen.",
+          "choices": []
+        },
+        "end1": {
+          "speaker": "店員 · Kasir",
+          "japanese": "ありがとうございます。五百円です。",
+          "furigana": "ありがとうございます。ごひゃくえんです。",
+          "romaji": "Arigatou gozaimasu. Gohyaku-en desu.",
+          "meaning": "Terima kasih. Totalnya 500 yen.",
+          "choices": []
+        }
+      }
+    },
+    {
+      "id": "perkenalan",
+      "title": "Berkenalan di kelas",
+      "location": "Kelas bahasa",
+      "level": "N5",
+      "start": "start",
+      "nodes": {
+        "start": {
+          "speaker": "クラスメート · Teman sekelas",
+          "japanese": "はじめまして。お名前は何ですか。",
+          "furigana": "はじめまして。おなまえはなんですか。",
+          "romaji": "Hajimemashite. O-namae wa nan desu ka?",
+          "meaning": "Salam kenal. Siapa nama Anda?",
+          "choices": [
+            {
+              "japanese": "アニです。よろしくお願いします。",
+              "furigana": "あにです。よろしくおねがいします。",
+              "romaji": "Ani desu. Yoroshiku onegaishimasu.",
+              "meaning": "Saya Ani. Senang berkenalan denganmu.",
+              "next": "end0"
+            },
+            {
+              "japanese": "リナです。インドネシアから来ました。",
+              "furigana": "りなです。いんどねしあからきました。",
+              "romaji": "Rina desu. Indoneshia kara kimashita.",
+              "meaning": "Saya Rina. Saya berasal dari Indonesia.",
+              "next": "end1"
+            }
+          ]
+        },
+        "end0": {
+          "speaker": "クラスメート · Teman sekelas",
+          "japanese": "アニさんですね。よろしくお願いします。",
+          "furigana": "あにさんですね。よろしくおねがいします。",
+          "romaji": "Ani-san desu ne. Yoroshiku onegaishimasu.",
+          "meaning": "Ani, ya. Senang berkenalan.",
+          "choices": []
+        },
+        "end1": {
+          "speaker": "クラスメート · Teman sekelas",
+          "japanese": "インドネシアからですね。よろしくお願いします。",
+          "furigana": "いんどねしあからですね。よろしくおねがいします。",
+          "romaji": "Indoneshia kara desu ne. Yoroshiku onegaishimasu.",
+          "meaning": "Dari Indonesia, ya. Senang berkenalan.",
+          "choices": []
+        }
+      }
+    },
+    {
+      "id": "peron",
+      "title": "Mencari peron",
+      "location": "Papan informasi stasiun",
+      "level": "N5",
+      "start": "start",
+      "nodes": {
+        "start": {
+          "speaker": "駅員 · Petugas",
+          "japanese": "どちらまでですか。",
+          "furigana": "どちらまでですか。",
+          "romaji": "Dochira made desu ka?",
+          "meaning": "Anda hendak pergi sampai mana?",
+          "choices": [
+            {
+              "japanese": "新宿までお願いします。何番線ですか。",
+              "furigana": "しんじゅくまでおねがいします。なんばんせんですか。",
+              "romaji": "Shinjuku made onegaishimasu. Nanbansen desu ka?",
+              "meaning": "Ke Shinjuku, tolong. Peron berapa?",
+              "next": "end0"
+            },
+            {
+              "japanese": "上野までお願いします。何時に出ますか。",
+              "furigana": "うえのまでおねがいします。なんじにでますか。",
+              "romaji": "Ueno made onegaishimasu. Nanji ni demasu ka?",
+              "meaning": "Ke Ueno, tolong. Berangkat pukul berapa?",
+              "next": "end1"
+            }
+          ]
+        },
+        "end0": {
+          "speaker": "駅員 · Petugas",
+          "japanese": "山手線は二番線です。",
+          "furigana": "やまのてせんはにばんせんです。",
+          "romaji": "Yamanote-sen wa niban-sen desu.",
+          "meaning": "Jalur Yamanote ada di peron dua.",
+          "choices": []
+        },
+        "end1": {
+          "speaker": "駅員 · Petugas",
+          "japanese": "次の電車は三時十五分です。",
+          "furigana": "つぎのでんしゃはさんじじゅうごふんです。",
+          "romaji": "Tsugi no densha wa sanji juugofun desu.",
+          "meaning": "Kereta berikutnya pukul 3.15.",
+          "choices": []
+        }
+      }
+    },
+    {
+      "id": "kafe",
+      "title": "Memesan minuman di kafe",
+      "location": "Kafe",
+      "level": "N5",
+      "start": "start",
+      "nodes": {
+        "start": {
+          "speaker": "店員 · Barista",
+          "japanese": "ご注文は何にしますか。",
+          "furigana": "ごちゅうもんはなににしますか。",
+          "romaji": "Go-chuumon wa nani ni shimasu ka?",
+          "meaning": "Mau memesan apa?",
+          "choices": [
+            {
+              "japanese": "コーヒーを一つお願いします。",
+              "furigana": "こーひーをひとつおねがいします。",
+              "romaji": "Koohii o hitotsu onegaishimasu.",
+              "meaning": "Satu kopi, tolong.",
+              "next": "end0"
+            },
+            {
+              "japanese": "紅茶を一つください。",
+              "furigana": "こうちゃをひとつください。",
+              "romaji": "Koucha o hitotsu kudasai.",
+              "meaning": "Satu teh hitam, tolong.",
+              "next": "end1"
+            }
+          ]
+        },
+        "end0": {
+          "speaker": "店員 · Barista",
+          "japanese": "かしこまりました。コーヒーですね。",
+          "furigana": "かしこまりました。こーひーですね。",
+          "romaji": "Kashikomarimashita. Koohii desu ne.",
+          "meaning": "Baik, satu kopi.",
+          "choices": []
+        },
+        "end1": {
+          "speaker": "店員 · Barista",
+          "japanese": "かしこまりました。紅茶ですね。",
+          "furigana": "かしこまりました。こうちゃですね。",
+          "romaji": "Kashikomarimashita. Koucha desu ne.",
+          "meaning": "Baik, satu teh hitam.",
+          "choices": []
+        }
+      }
+    },
+    {
+      "id": "belanja",
+      "title": "Mencari pakaian",
+      "location": "Toko pakaian",
+      "level": "N5",
+      "start": "start",
+      "nodes": {
+        "start": {
+          "speaker": "店員 · Pramuniaga",
+          "japanese": "何かお探しですか。",
+          "furigana": "なにかおさがしですか。",
+          "romaji": "Nanika o-osagashi desu ka?",
+          "meaning": "Apakah Anda sedang mencari sesuatu?",
+          "choices": [
+            {
+              "japanese": "このシャツを見せてください。",
+              "furigana": "このしゃつをみせてください。",
+              "romaji": "Kono shatsu o misete kudasai.",
+              "meaning": "Tolong tunjukkan kemeja ini.",
+              "next": "end0"
+            },
+            {
+              "japanese": "黒いズボンはありますか。",
+              "furigana": "くろいずぼんはありますか。",
+              "romaji": "Kuroi zubon wa arimasu ka?",
+              "meaning": "Apakah ada celana hitam?",
+              "next": "end1"
+            }
+          ]
+        },
+        "end0": {
+          "speaker": "店員 · Pramuniaga",
+          "japanese": "こちらのシャツですね。どうぞ。",
+          "furigana": "こちらのしゃつですね。どうぞ。",
+          "romaji": "Kochira no shatsu desu ne. Douzo.",
+          "meaning": "Kemeja ini, ya. Silakan.",
+          "choices": []
+        },
+        "end1": {
+          "speaker": "店員 · Pramuniaga",
+          "japanese": "はい、黒いズボンはこちらです。",
+          "furigana": "はい、くろいずぼんはこちらです。",
+          "romaji": "Hai, kuroi zubon wa kochira desu.",
+          "meaning": "Ya, celana hitam ada di sini.",
+          "choices": []
+        }
+      }
+    },
+    {
+      "id": "klinik",
+      "title": "Menjelaskan gejala",
+      "location": "Klinik",
+      "level": "N5",
+      "start": "start",
+      "nodes": {
+        "start": {
+          "speaker": "受付 · Petugas klinik",
+          "japanese": "今日はどうしましたか。",
+          "furigana": "きょうはどうしましたか。",
+          "romaji": "Kyou wa dou shimashita ka?",
+          "meaning": "Ada keluhan apa hari ini?",
+          "choices": [
+            {
+              "japanese": "頭が痛いです。",
+              "furigana": "あたまがいたいです。",
+              "romaji": "Atama ga itai desu.",
+              "meaning": "Kepala saya sakit.",
+              "next": "end0"
+            },
+            {
+              "japanese": "おなかが痛いです。",
+              "furigana": "おなかがいたいです。",
+              "romaji": "Onaka ga itai desu.",
+              "meaning": "Perut saya sakit.",
+              "next": "end1"
+            }
+          ]
+        },
+        "end0": {
+          "speaker": "受付 · Petugas klinik",
+          "japanese": "分かりました。こちらでお待ちください。",
+          "furigana": "わかりました。こちらでおまちください。",
+          "romaji": "Wakarimashita. Kochira de omachi kudasai.",
+          "meaning": "Baik. Silakan menunggu di sini.",
+          "choices": []
+        },
+        "end1": {
+          "speaker": "受付 · Petugas klinik",
+          "japanese": "分かりました。体温を測りましょう。",
+          "furigana": "わかりました。たいおんをはかりましょう。",
+          "romaji": "Wakarimashita. Taion o hakarimashou.",
+          "meaning": "Baik. Mari kita ukur suhu tubuh.",
+          "choices": []
+        }
+      }
+    }
+  ]
+}

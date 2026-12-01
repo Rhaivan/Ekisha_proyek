@@ -1,0 +1,184 @@
+[
+  {
+    "id": "aisatsu-n5",
+    "level": "N5",
+    "type": "kosakata",
+    "code": "N-01",
+    "title": "Salam dan perkenalan",
+    "japanese": "あいさつと自己紹介",
+    "route": "MIDORI",
+    "duration": 8,
+    "description": "Ungkapan dasar untuk menyapa dan memperkenalkan diri.",
+    "words": [
+      {
+        "jp": "おはようございます",
+        "furigana": "おはようございます",
+        "romaji": "ohayō gozaimasu",
+        "meaning": "Selamat pagi (sopan)"
+      },
+      {
+        "jp": "こんにちは",
+        "furigana": "こんにちは",
+        "romaji": "konnichiwa",
+        "meaning": "Selamat siang / halo"
+      },
+      {
+        "jp": "こんばんは",
+        "furigana": "こんばんは",
+        "romaji": "konbanwa",
+        "meaning": "Selamat malam"
+      },
+      {
+        "jp": "はじめまして",
+        "furigana": "はじめまして",
+        "romaji": "hajimemashite",
+        "meaning": "Salam kenal (saat pertama bertemu)"
+      },
+      {
+        "jp": "わたし",
+        "furigana": "わたし",
+        "romaji": "watashi",
+        "meaning": "Saya"
+      },
+      {
+        "jp": "よろしくお願いします",
+        "furigana": "よろしくおねがいします",
+        "romaji": "yoroshiku onegaishimasu",
+        "meaning": "Mohon bantuannya / senang berkenalan"
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "わたしは ___ です。",
+        "furigana": "わたしは ___ です。",
+        "reading": "watashi wa ___ desu.",
+        "meaning": "Saya adalah ___.",
+        "note": "は ditulis ha, tetapi dibaca wa saat menjadi partikel topik."
+      }
+    ],
+    "example": "わたしはアニです。 (Watashi wa Ani desu.) — Saya Ani."
+  },
+  {
+    "id": "kana-hiragana",
+    "level": "N5",
+    "type": "kana",
+    "code": "N-02",
+    "title": "Hiragana: vokal dan baris K",
+    "japanese": "ひらがな · あ行・か行",
+    "route": "MIDORI",
+    "duration": 10,
+    "description": "Kenali lima vokal dan konsonan K dalam hiragana.",
+    "characters": [
+      {
+        "jp": "あ",
+        "reading": "a",
+        "meaning": "a"
+      },
+      {
+        "jp": "い",
+        "reading": "i",
+        "meaning": "i"
+      },
+      {
+        "jp": "う",
+        "reading": "u",
+        "meaning": "u"
+      },
+      {
+        "jp": "え",
+        "reading": "e",
+        "meaning": "e"
+      },
+      {
+        "jp": "お",
+        "reading": "o",
+        "meaning": "o"
+      },
+      {
+        "jp": "か",
+        "reading": "ka",
+        "meaning": "ka"
+      },
+      {
+        "jp": "き",
+        "reading": "ki",
+        "meaning": "ki"
+      },
+      {
+        "jp": "く",
+        "reading": "ku",
+        "meaning": "ku"
+      },
+      {
+        "jp": "け",
+        "reading": "ke",
+        "meaning": "ke"
+      },
+      {
+        "jp": "こ",
+        "reading": "ko",
+        "meaning": "ko"
+      }
+    ]
+  },
+  {
+    "id": "kanji-mizu",
+    "level": "N5",
+    "type": "kanji",
+    "code": "N-03",
+    "title": "Kanji 水 — air",
+    "japanese": "水 · みず",
+    "route": "MIDORI",
+    "duration": 7,
+    "description": "Kanji dasar untuk air, dengan bacaan Jepang dan gabungan kata umum.",
+    "characters": [
+      {
+        "jp": "水",
+        "furigana": "みず · スイ",
+        "romaji": "mizu · sui",
+        "meaning": "air"
+      },
+      {
+        "jp": "水曜日",
+        "furigana": "すいようび",
+        "romaji": "suiyōbi",
+        "meaning": "hari Rabu"
+      },
+      {
+        "jp": "水道",
+        "furigana": "すいどう",
+        "romaji": "suidō",
+        "meaning": "saluran air"
+      }
+    ],
+    "strokeCount": 4
+  },
+  {
+    "id": "grammar-desu",
+    "level": "N5",
+    "type": "tata-bahasa",
+    "code": "N-04",
+    "title": "Kalimat nominal dengan です",
+    "japanese": "名詞文 · です",
+    "route": "MIDORI",
+    "duration": 9,
+    "description": "Menyatakan identitas atau klasifikasi dengan pola sopan dasar.",
+    "grammar": [
+      {
+        "pattern": "A は B です。",
+        "furigana": "A は B です。",
+        "reading": "A wa B desu.",
+        "meaning": "A adalah B.",
+        "note": "です (desu) memberi nuansa sopan. は menandai topik dan dibaca wa."
+      },
+      {
+        "pattern": "A は B じゃありません。",
+        "furigana": "A は B じゃありません。",
+        "reading": "A wa B ja arimasen.",
+        "meaning": "A bukan B.",
+        "note": "Bentuk negatif sopan yang umum dalam percakapan."
+      }
+    ],
+    "example": "田中さんは先生です。 (Tanaka-san wa sensei desu.) — Tanaka adalah guru."
+  }
+]

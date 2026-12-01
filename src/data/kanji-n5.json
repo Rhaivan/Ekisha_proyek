@@ -1,0 +1,2442 @@
+{
+  "schemaVersion": "1.0",
+  "dataset": "kanji-n5",
+  "language": "id",
+  "level": "N5",
+  "sourceNotes": [
+    "JLPT tidak menerbitkan daftar kanji N5 resmi yang tetap; 80 entri ini adalah pilihan fondasional yang umum diajarkan untuk pemula.",
+    "Bacaan yang dicantumkan adalah bacaan umum tingkat pemula, bukan seluruh bacaan kamus; bacaan contoh kata ditulis dalam kana.",
+    "Jumlah goresan dan klasifikasi radikal mengikuti konvensi kamus kanji Jepang."
+  ],
+  "items": [
+    {
+      "kanji": "一",
+      "onyomi": [
+        "イチ",
+        "イツ"
+      ],
+      "kunyomi": [
+        "ひと(つ)"
+      ],
+      "meaning": [
+        "satu"
+      ],
+      "examples": [
+        {
+          "word": "一つ",
+          "reading": "ひとつ",
+          "meaning": "satu"
+        },
+        {
+          "word": "一日",
+          "reading": "いちにち",
+          "meaning": "satu hari"
+        }
+      ],
+      "strokeCount": 1,
+      "radical": {
+        "character": "一",
+        "meaning": "satu"
+      }
+    },
+    {
+      "kanji": "二",
+      "onyomi": [
+        "ニ"
+      ],
+      "kunyomi": [
+        "ふた(つ)",
+        "ふた"
+      ],
+      "meaning": [
+        "dua"
+      ],
+      "examples": [
+        {
+          "word": "二つ",
+          "reading": "ふたつ",
+          "meaning": "dua"
+        },
+        {
+          "word": "二月",
+          "reading": "にがつ",
+          "meaning": "Februari"
+        }
+      ],
+      "strokeCount": 2,
+      "radical": {
+        "character": "二",
+        "meaning": "dua"
+      }
+    },
+    {
+      "kanji": "三",
+      "onyomi": [
+        "サン"
+      ],
+      "kunyomi": [
+        "み(つ)",
+        "みっ(つ)"
+      ],
+      "meaning": [
+        "tiga"
+      ],
+      "examples": [
+        {
+          "word": "三つ",
+          "reading": "みっつ",
+          "meaning": "tiga"
+        },
+        {
+          "word": "三月",
+          "reading": "さんがつ",
+          "meaning": "Maret"
+        }
+      ],
+      "strokeCount": 3,
+      "radical": {
+        "character": "一",
+        "meaning": "satu"
+      }
+    },
+    {
+      "kanji": "四",
+      "onyomi": [
+        "シ"
+      ],
+      "kunyomi": [
+        "よ",
+        "よん",
+        "よっ(つ)"
+      ],
+      "meaning": [
+        "empat"
+      ],
+      "examples": [
+        {
+          "word": "四つ",
+          "reading": "よっつ",
+          "meaning": "empat"
+        },
+        {
+          "word": "四月",
+          "reading": "しがつ",
+          "meaning": "April"
+        }
+      ],
+      "strokeCount": 5,
+      "radical": {
+        "character": "囗",
+        "meaning": "kepungan"
+      }
+    },
+    {
+      "kanji": "五",
+      "onyomi": [
+        "ゴ"
+      ],
+      "kunyomi": [
+        "いつ",
+        "いつ(つ)"
+      ],
+      "meaning": [
+        "lima"
+      ],
+      "examples": [
+        {
+          "word": "五つ",
+          "reading": "いつつ",
+          "meaning": "lima"
+        },
+        {
+          "word": "五月",
+          "reading": "ごがつ",
+          "meaning": "Mei"
+        }
+      ],
+      "strokeCount": 4,
+      "radical": {
+        "character": "二",
+        "meaning": "dua"
+      }
+    },
+    {
+      "kanji": "六",
+      "onyomi": [
+        "ロク"
+      ],
+      "kunyomi": [
+        "む",
+        "む(つ)",
+        "むっ(つ)",
+        "むい"
+      ],
+      "meaning": [
+        "enam"
+      ],
+      "examples": [
+        {
+          "word": "六つ",
+          "reading": "むっつ",
+          "meaning": "enam"
+        },
+        {
+          "word": "六月",
+          "reading": "ろくがつ",
+          "meaning": "Juni"
+        }
+      ],
+      "strokeCount": 4,
+      "radical": {
+        "character": "八",
+        "meaning": "delapan"
+      }
+    },
+    {
+      "kanji": "七",
+      "onyomi": [
+        "シチ"
+      ],
+      "kunyomi": [
+        "なな",
+        "なな(つ)",
+        "なの"
+      ],
+      "meaning": [
+        "tujuh"
+      ],
+      "examples": [
+        {
+          "word": "七つ",
+          "reading": "ななつ",
+          "meaning": "tujuh"
+        },
+        {
+          "word": "七月",
+          "reading": "しちがつ",
+          "meaning": "Juli"
+        }
+      ],
+      "strokeCount": 2,
+      "radical": {
+        "character": "一",
+        "meaning": "satu"
+      }
+    },
+    {
+      "kanji": "八",
+      "onyomi": [
+        "ハチ"
+      ],
+      "kunyomi": [
+        "や",
+        "や(つ)",
+        "やっ(つ)",
+        "よう"
+      ],
+      "meaning": [
+        "delapan"
+      ],
+      "examples": [
+        {
+          "word": "八つ",
+          "reading": "やっつ",
+          "meaning": "delapan"
+        },
+        {
+          "word": "八月",
+          "reading": "はちがつ",
+          "meaning": "Agustus"
+        }
+      ],
+      "strokeCount": 2,
+      "radical": {
+        "character": "八",
+        "meaning": "delapan"
+      }
+    },
+    {
+      "kanji": "九",
+      "onyomi": [
+        "キュウ",
+        "ク"
+      ],
+      "kunyomi": [
+        "ここの",
+        "ここの(つ)"
+      ],
+      "meaning": [
+        "sembilan"
+      ],
+      "examples": [
+        {
+          "word": "九つ",
+          "reading": "ここのつ",
+          "meaning": "sembilan"
+        },
+        {
+          "word": "九月",
+          "reading": "くがつ",
+          "meaning": "September"
+        }
+      ],
+      "strokeCount": 2,
+      "radical": {
+        "character": "乙",
+        "meaning": "乙"
+      }
+    },
+    {
+      "kanji": "十",
+      "onyomi": [
+        "ジュウ",
+        "ジッ"
+      ],
+      "kunyomi": [
+        "とお",
+        "と"
+      ],
+      "meaning": [
+        "sepuluh"
+      ],
+      "examples": [
+        {
+          "word": "十",
+          "reading": "じゅう",
+          "meaning": "sepuluh"
+        },
+        {
+          "word": "十月",
+          "reading": "じゅうがつ",
+          "meaning": "Oktober"
+        }
+      ],
+      "strokeCount": 2,
+      "radical": {
+        "character": "十",
+        "meaning": "sepuluh"
+      }
+    },
+    {
+      "kanji": "百",
+      "onyomi": [
+        "ヒャク"
+      ],
+      "kunyomi": [
+        "もも"
+      ],
+      "meaning": [
+        "seratus"
+      ],
+      "examples": [
+        {
+          "word": "百",
+          "reading": "ひゃく",
+          "meaning": "seratus"
+        },
+        {
+          "word": "百円",
+          "reading": "ひゃくえん",
+          "meaning": "100 yen"
+        }
+      ],
+      "strokeCount": 6,
+      "radical": {
+        "character": "白",
+        "meaning": "putih"
+      }
+    },
+    {
+      "kanji": "千",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "ち"
+      ],
+      "meaning": [
+        "seribu"
+      ],
+      "examples": [
+        {
+          "word": "千",
+          "reading": "せん",
+          "meaning": "seribu"
+        },
+        {
+          "word": "千円",
+          "reading": "せんえん",
+          "meaning": "1000 yen"
+        }
+      ],
+      "strokeCount": 3,
+      "radical": {
+        "character": "十",
+        "meaning": "sepuluh"
+      }
+    },
+    {
+      "kanji": "日",
+      "onyomi": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunyomi": [
+        "ひ",
+        "か"
+      ],
+      "meaning": [
+        "hari",
+        "matahari"
+      ],
+      "examples": [
+        {
+          "word": "日本",
+          "reading": "にほん",
+          "meaning": "Jepang"
+        },
+        {
+          "word": "毎日",
+          "reading": "まいにち",
+          "meaning": "setiap hari"
+        }
+      ],
+      "strokeCount": 4,
+      "radical": {
+        "character": "日",
+        "meaning": "matahari"
+      }
+    },
+    {
+      "kanji": "月",
+      "onyomi": [
+        "ゲツ",
+        "ガツ"
+      ],
+      "kunyomi": [
+        "つき"
+      ],
+      "meaning": [
+        "bulan"
+      ],
+      "examples": [
+        {
+          "word": "月",
+          "reading": "つき",
+          "meaning": "bulan"
+        },
+        {
+          "word": "月曜日",
+          "reading": "げつようび",
+          "meaning": "Senin"
+        }
+      ],
+      "strokeCount": 4,
+      "radical": {
+        "character": "月",
+        "meaning": "bulan"
+      }
+    },
+    {
+      "kanji": "火",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "ひ",
+        "ほ"
+      ],
+      "meaning": [
+        "api"
+      ],
+      "examples": [
+        {
+          "word": "火",
+          "reading": "ひ",
+          "meaning": "api"
+        },
+        {
+          "word": "火曜日",
+          "reading": "かようび",
+          "meaning": "Selasa"
+        }
+      ],
+      "strokeCount": 4,
+      "radical": {
+        "character": "火",
+        "meaning": "api"
+      }
+    },
+    {
+      "kanji": "水",
+      "onyomi": [
+        "スイ"
+      ],
+      "kunyomi": [
+        "みず"
+      ],
+      "meaning": [
+        "air"
+      ],
+      "examples": [
+        {
+          "word": "水",
+          "reading": "みず",
+          "meaning": "air"
+        },
+        {
+          "word": "水曜日",
+          "reading": "すいようび",
+          "meaning": "Rabu"
+        }
+      ],
+      "strokeCount": 4,
+      "radical": {
+        "character": "水",
+        "meaning": "air"
+      }
+    },
+    {
+      "kanji": "木",
+      "onyomi": [
+        "モク",
+        "ボク"
+      ],
+      "kunyomi": [
+        "き",
+        "こ"
+      ],
+      "meaning": [
+        "pohon",
+        "kayu"
+      ],
+      "examples": [
+        {
+          "word": "木",
+          "reading": "き",
+          "meaning": "pohon"
+        },
+        {
+          "word": "木曜日",
+          "reading": "もくようび",
+          "meaning": "Kamis"
+        }
+      ],
+      "strokeCount": 4,
+      "radical": {
+        "character": "木",
+        "meaning": "pohon"
+      }
+    },
+    {
+      "kanji": "金",
+      "onyomi": [
+        "キン",
+        "コン"
+      ],
+      "kunyomi": [
+        "かね",
+        "かな"
+      ],
+      "meaning": [
+        "emas",
+        "uang"
+      ],
+      "examples": [
+        {
+          "word": "お金",
+          "reading": "おかね",
+          "meaning": "uang"
+        },
+        {
+          "word": "金曜日",
+          "reading": "きんようび",
+          "meaning": "Jumat"
+        }
+      ],
+      "strokeCount": 8,
+      "radical": {
+        "character": "金",
+        "meaning": "logam"
+      }
+    },
+    {
+      "kanji": "土",
+      "onyomi": [
+        "ド",
+        "ト"
+      ],
+      "kunyomi": [
+        "つち"
+      ],
+      "meaning": [
+        "tanah"
+      ],
+      "examples": [
+        {
+          "word": "土",
+          "reading": "つち",
+          "meaning": "tanah"
+        },
+        {
+          "word": "土曜日",
+          "reading": "どようび",
+          "meaning": "Sabtu"
+        }
+      ],
+      "strokeCount": 3,
+      "radical": {
+        "character": "土",
+        "meaning": "tanah"
+      }
+    },
+    {
+      "kanji": "年",
+      "onyomi": [
+        "ネン"
+      ],
+      "kunyomi": [
+        "とし"
+      ],
+      "meaning": [
+        "tahun"
+      ],
+      "examples": [
+        {
+          "word": "今年",
+          "reading": "ことし",
+          "meaning": "tahun ini"
+        },
+        {
+          "word": "年",
+          "reading": "とし",
+          "meaning": "tahun"
+        }
+      ],
+      "strokeCount": 6,
+      "radical": {
+        "character": "干",
+        "meaning": "kering"
+      }
+    },
+    {
+      "kanji": "時",
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "とき"
+      ],
+      "meaning": [
+        "waktu",
+        "jam"
+      ],
+      "examples": [
+        {
+          "word": "時間",
+          "reading": "じかん",
+          "meaning": "waktu"
+        },
+        {
+          "word": "一時",
+          "reading": "いちじ",
+          "meaning": "pukul satu"
+        }
+      ],
+      "strokeCount": 10,
+      "radical": {
+        "character": "日",
+        "meaning": "matahari"
+      }
+    },
+    {
+      "kanji": "分",
+      "onyomi": [
+        "ブン",
+        "フン",
+        "ブ"
+      ],
+      "kunyomi": [
+        "わ(ける)",
+        "わ(かる)"
+      ],
+      "meaning": [
+        "menit",
+        "bagian",
+        "memahami"
+      ],
+      "examples": [
+        {
+          "word": "五分",
+          "reading": "ごふん",
+          "meaning": "lima menit"
+        },
+        {
+          "word": "分かる",
+          "reading": "わかる",
+          "meaning": "mengerti"
+        }
+      ],
+      "strokeCount": 4,
+      "radical": {
+        "character": "刀",
+        "meaning": "pisau"
+      }
+    },
+    {
+      "kanji": "半",
+      "onyomi": [
+        "ハン"
+      ],
+      "kunyomi": [
+        "なか(ば)"
+      ],
+      "meaning": [
+        "setengah"
+      ],
+      "examples": [
+        {
+          "word": "半分",
+          "reading": "はんぶん",
+          "meaning": "setengah"
+        },
+        {
+          "word": "一時半",
+          "reading": "いちじはん",
+          "meaning": "pukul setengah dua"
+        }
+      ],
+      "strokeCount": 5,
+      "radical": {
+        "character": "十",
+        "meaning": "sepuluh"
+      }
+    },
+    {
+      "kanji": "今",
+      "onyomi": [
+        "コン",
+        "キン"
+      ],
+      "kunyomi": [
+        "いま"
+      ],
+      "meaning": [
+        "sekarang"
+      ],
+      "examples": [
+        {
+          "word": "今",
+          "reading": "いま",
+          "meaning": "sekarang"
+        },
+        {
+          "word": "今日",
+          "reading": "きょう",
+          "meaning": "hari ini"
+        }
+      ],
+      "strokeCount": 4,
+      "radical": {
+        "character": "人",
+        "meaning": "orang"
+      }
+    },
+    {
+      "kanji": "先",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "さき"
+      ],
+      "meaning": [
+        "sebelum",
+        "depan"
+      ],
+      "examples": [
+        {
+          "word": "先生",
+          "reading": "せんせい",
+          "meaning": "guru"
+        },
+        {
+          "word": "先",
+          "reading": "さき",
+          "meaning": "sebelumnya"
+        }
+      ],
+      "strokeCount": 6,
+      "radical": {
+        "character": "儿",
+        "meaning": "kaki"
+      }
+    },
+    {
+      "kanji": "生",
+      "onyomi": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "い(きる)",
+        "う(まれる)",
+        "なま"
+      ],
+      "meaning": [
+        "hidup",
+        "lahir"
+      ],
+      "examples": [
+        {
+          "word": "学生",
+          "reading": "がくせい",
+          "meaning": "murid"
+        },
+        {
+          "word": "生まれる",
+          "reading": "うまれる",
+          "meaning": "dilahirkan"
+        }
+      ],
+      "strokeCount": 5,
+      "radical": {
+        "character": "生",
+        "meaning": "hidup"
+      }
+    },
+    {
+      "kanji": "学",
+      "onyomi": [
+        "ガク"
+      ],
+      "kunyomi": [
+        "まな(ぶ)"
+      ],
+      "meaning": [
+        "belajar"
+      ],
+      "examples": [
+        {
+          "word": "学生",
+          "reading": "がくせい",
+          "meaning": "murid"
+        },
+        {
+          "word": "学校",
+          "reading": "がっこう",
+          "meaning": "sekolah"
+        }
+      ],
+      "strokeCount": 8,
+      "radical": {
+        "character": "子",
+        "meaning": "anak"
+      }
+    },
+    {
+      "kanji": "校",
+      "onyomi": [
+        "コウ"
+      ],
+      "kunyomi": [],
+      "meaning": [
+        "sekolah"
+      ],
+      "examples": [
+        {
+          "word": "学校",
+          "reading": "がっこう",
+          "meaning": "sekolah"
+        },
+        {
+          "word": "高校",
+          "reading": "こうこう",
+          "meaning": "SMA"
+        }
+      ],
+      "strokeCount": 10,
+      "radical": {
+        "character": "木",
+        "meaning": "pohon"
+      }
+    },
+    {
+      "kanji": "小",
+      "onyomi": [
+        "ショウ"
+      ],
+      "kunyomi": [
+        "ちい(さい)",
+        "こ",
+        "お"
+      ],
+      "meaning": [
+        "kecil"
+      ],
+      "examples": [
+        {
+          "word": "小さい",
+          "reading": "ちいさい",
+          "meaning": "kecil"
+        },
+        {
+          "word": "小学校",
+          "reading": "しょうがっこう",
+          "meaning": "SD"
+        }
+      ],
+      "strokeCount": 3,
+      "radical": {
+        "character": "小",
+        "meaning": "kecil"
+      }
+    },
+    {
+      "kanji": "中",
+      "onyomi": [
+        "チュウ"
+      ],
+      "kunyomi": [
+        "なか"
+      ],
+      "meaning": [
+        "tengah",
+        "dalam"
+      ],
+      "examples": [
+        {
+          "word": "中",
+          "reading": "なか",
+          "meaning": "dalam"
+        },
+        {
+          "word": "中学生",
+          "reading": "ちゅうがくせい",
+          "meaning": "siswa SMP"
+        }
+      ],
+      "strokeCount": 4,
+      "radical": {
+        "character": "丨",
+        "meaning": "garis"
+      }
+    },
+    {
+      "kanji": "大",
+      "onyomi": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunyomi": [
+        "おお(きい)",
+        "おお"
+      ],
+      "meaning": [
+        "besar"
+      ],
+      "examples": [
+        {
+          "word": "大きい",
+          "reading": "おおきい",
+          "meaning": "besar"
+        },
+        {
+          "word": "大学",
+          "reading": "だいがく",
+          "meaning": "universitas"
+        }
+      ],
+      "strokeCount": 3,
+      "radical": {
+        "character": "大",
+        "meaning": "besar"
+      }
+    },
+    {
+      "kanji": "人",
+      "onyomi": [
+        "ジン",
+        "ニン"
+      ],
+      "kunyomi": [
+        "ひと"
+      ],
+      "meaning": [
+        "orang"
+      ],
+      "examples": [
+        {
+          "word": "人",
+          "reading": "ひと",
+          "meaning": "orang"
+        },
+        {
+          "word": "日本人",
+          "reading": "にほんじん",
+          "meaning": "orang Jepang"
+        }
+      ],
+      "strokeCount": 2,
+      "radical": {
+        "character": "人",
+        "meaning": "orang"
+      }
+    },
+    {
+      "kanji": "男",
+      "onyomi": [
+        "ダン",
+        "ナン"
+      ],
+      "kunyomi": [
+        "おとこ"
+      ],
+      "meaning": [
+        "laki-laki"
+      ],
+      "examples": [
+        {
+          "word": "男の人",
+          "reading": "おとこのひと",
+          "meaning": "laki-laki"
+        },
+        {
+          "word": "男子",
+          "reading": "だんし",
+          "meaning": "anak laki-laki"
+        }
+      ],
+      "strokeCount": 7,
+      "radical": {
+        "character": "田",
+        "meaning": "sawah"
+      }
+    },
+    {
+      "kanji": "女",
+      "onyomi": [
+        "ジョ",
+        "ニョ"
+      ],
+      "kunyomi": [
+        "おんな",
+        "め"
+      ],
+      "meaning": [
+        "perempuan"
+      ],
+      "examples": [
+        {
+          "word": "女の人",
+          "reading": "おんなのひと",
+          "meaning": "perempuan"
+        },
+        {
+          "word": "女子",
+          "reading": "じょし",
+          "meaning": "anak perempuan"
+        }
+      ],
+      "strokeCount": 3,
+      "radical": {
+        "character": "女",
+        "meaning": "perempuan"
+      }
+    },
+    {
+      "kanji": "子",
+      "onyomi": [
+        "シ",
+        "ス"
+      ],
+      "kunyomi": [
+        "こ"
+      ],
+      "meaning": [
+        "anak"
+      ],
+      "examples": [
+        {
+          "word": "子ども",
+          "reading": "こども",
+          "meaning": "anak"
+        },
+        {
+          "word": "女の子",
+          "reading": "おんなのこ",
+          "meaning": "anak perempuan"
+        }
+      ],
+      "strokeCount": 3,
+      "radical": {
+        "character": "子",
+        "meaning": "anak"
+      }
+    },
+    {
+      "kanji": "本",
+      "onyomi": [
+        "ホン"
+      ],
+      "kunyomi": [
+        "もと"
+      ],
+      "meaning": [
+        "buku",
+        "asal"
+      ],
+      "examples": [
+        {
+          "word": "本",
+          "reading": "ほん",
+          "meaning": "buku"
+        },
+        {
+          "word": "日本",
+          "reading": "にほん",
+          "meaning": "Jepang"
+        }
+      ],
+      "strokeCount": 5,
+      "radical": {
+        "character": "木",
+        "meaning": "pohon"
+      }
+    },
+    {
+      "kanji": "名",
+      "onyomi": [
+        "メイ",
+        "ミョウ"
+      ],
+      "kunyomi": [
+        "な"
+      ],
+      "meaning": [
+        "nama"
+      ],
+      "examples": [
+        {
+          "word": "名前",
+          "reading": "なまえ",
+          "meaning": "nama"
+        },
+        {
+          "word": "有名",
+          "reading": "ゆうめい",
+          "meaning": "terkenal"
+        }
+      ],
+      "strokeCount": 6,
+      "radical": {
+        "character": "口",
+        "meaning": "mulut"
+      }
+    },
+    {
+      "kanji": "何",
+      "onyomi": [
+        "カ"
+      ],
+      "kunyomi": [
+        "なに",
+        "なん"
+      ],
+      "meaning": [
+        "apa"
+      ],
+      "examples": [
+        {
+          "word": "何",
+          "reading": "なに",
+          "meaning": "apa"
+        },
+        {
+          "word": "何人",
+          "reading": "なんにん",
+          "meaning": "berapa orang"
+        }
+      ],
+      "strokeCount": 7,
+      "radical": {
+        "character": "人",
+        "meaning": "orang"
+      }
+    },
+    {
+      "kanji": "上",
+      "onyomi": [
+        "ジョウ",
+        "ショウ"
+      ],
+      "kunyomi": [
+        "うえ",
+        "あ(げる)",
+        "のぼ(る)"
+      ],
+      "meaning": [
+        "atas",
+        "naik"
+      ],
+      "examples": [
+        {
+          "word": "上",
+          "reading": "うえ",
+          "meaning": "atas"
+        },
+        {
+          "word": "上手",
+          "reading": "じょうず",
+          "meaning": "mahir"
+        }
+      ],
+      "strokeCount": 3,
+      "radical": {
+        "character": "一",
+        "meaning": "satu"
+      }
+    },
+    {
+      "kanji": "下",
+      "onyomi": [
+        "カ",
+        "ゲ"
+      ],
+      "kunyomi": [
+        "した",
+        "さ(げる)",
+        "くだ(る)"
+      ],
+      "meaning": [
+        "bawah",
+        "turun"
+      ],
+      "examples": [
+        {
+          "word": "下",
+          "reading": "した",
+          "meaning": "bawah"
+        },
+        {
+          "word": "下さい",
+          "reading": "ください",
+          "meaning": "tolong berikan"
+        }
+      ],
+      "strokeCount": 3,
+      "radical": {
+        "character": "一",
+        "meaning": "satu"
+      }
+    },
+    {
+      "kanji": "左",
+      "onyomi": [
+        "サ"
+      ],
+      "kunyomi": [
+        "ひだり"
+      ],
+      "meaning": [
+        "kiri"
+      ],
+      "examples": [
+        {
+          "word": "左",
+          "reading": "ひだり",
+          "meaning": "kiri"
+        },
+        {
+          "word": "左手",
+          "reading": "ひだりて",
+          "meaning": "tangan kiri"
+        }
+      ],
+      "strokeCount": 5,
+      "radical": {
+        "character": "工",
+        "meaning": "pekerjaan"
+      }
+    },
+    {
+      "kanji": "右",
+      "onyomi": [
+        "ウ",
+        "ユウ"
+      ],
+      "kunyomi": [
+        "みぎ"
+      ],
+      "meaning": [
+        "kanan"
+      ],
+      "examples": [
+        {
+          "word": "右",
+          "reading": "みぎ",
+          "meaning": "kanan"
+        },
+        {
+          "word": "右手",
+          "reading": "みぎて",
+          "meaning": "tangan kanan"
+        }
+      ],
+      "strokeCount": 5,
+      "radical": {
+        "character": "口",
+        "meaning": "mulut"
+      }
+    },
+    {
+      "kanji": "前",
+      "onyomi": [
+        "ゼン"
+      ],
+      "kunyomi": [
+        "まえ"
+      ],
+      "meaning": [
+        "depan",
+        "sebelum"
+      ],
+      "examples": [
+        {
+          "word": "前",
+          "reading": "まえ",
+          "meaning": "depan"
+        },
+        {
+          "word": "午前",
+          "reading": "ごぜん",
+          "meaning": "pagi"
+        }
+      ],
+      "strokeCount": 9,
+      "radical": {
+        "character": "刀",
+        "meaning": "pisau"
+      }
+    },
+    {
+      "kanji": "後",
+      "onyomi": [
+        "ゴ",
+        "コウ"
+      ],
+      "kunyomi": [
+        "のち",
+        "うし(ろ)",
+        "あと"
+      ],
+      "meaning": [
+        "belakang",
+        "sesudah"
+      ],
+      "examples": [
+        {
+          "word": "後ろ",
+          "reading": "うしろ",
+          "meaning": "belakang"
+        },
+        {
+          "word": "午後",
+          "reading": "ごご",
+          "meaning": "sore"
+        }
+      ],
+      "strokeCount": 9,
+      "radical": {
+        "character": "彳",
+        "meaning": "langkah"
+      }
+    },
+    {
+      "kanji": "東",
+      "onyomi": [
+        "トウ"
+      ],
+      "kunyomi": [
+        "ひがし"
+      ],
+      "meaning": [
+        "timur"
+      ],
+      "examples": [
+        {
+          "word": "東",
+          "reading": "ひがし",
+          "meaning": "timur"
+        },
+        {
+          "word": "東京",
+          "reading": "とうきょう",
+          "meaning": "Tokyo"
+        }
+      ],
+      "strokeCount": 8,
+      "radical": {
+        "character": "木",
+        "meaning": "pohon"
+      }
+    },
+    {
+      "kanji": "西",
+      "onyomi": [
+        "セイ",
+        "サイ"
+      ],
+      "kunyomi": [
+        "にし"
+      ],
+      "meaning": [
+        "barat"
+      ],
+      "examples": [
+        {
+          "word": "西",
+          "reading": "にし",
+          "meaning": "barat"
+        },
+        {
+          "word": "西口",
+          "reading": "にしぐち",
+          "meaning": "pintu barat"
+        }
+      ],
+      "strokeCount": 6,
+      "radical": {
+        "character": "襾",
+        "meaning": "penutup"
+      }
+    },
+    {
+      "kanji": "南",
+      "onyomi": [
+        "ナン",
+        "ナ"
+      ],
+      "kunyomi": [
+        "みなみ"
+      ],
+      "meaning": [
+        "selatan"
+      ],
+      "examples": [
+        {
+          "word": "南",
+          "reading": "みなみ",
+          "meaning": "selatan"
+        },
+        {
+          "word": "南口",
+          "reading": "みなみぐち",
+          "meaning": "pintu selatan"
+        }
+      ],
+      "strokeCount": 9,
+      "radical": {
+        "character": "十",
+        "meaning": "sepuluh"
+      }
+    },
+    {
+      "kanji": "北",
+      "onyomi": [
+        "ホク"
+      ],
+      "kunyomi": [
+        "きた"
+      ],
+      "meaning": [
+        "utara"
+      ],
+      "examples": [
+        {
+          "word": "北",
+          "reading": "きた",
+          "meaning": "utara"
+        },
+        {
+          "word": "北口",
+          "reading": "きたぐち",
+          "meaning": "pintu utara"
+        }
+      ],
+      "strokeCount": 5,
+      "radical": {
+        "character": "匕",
+        "meaning": "sendok"
+      }
+    },
+    {
+      "kanji": "口",
+      "onyomi": [
+        "コウ",
+        "ク"
+      ],
+      "kunyomi": [
+        "くち"
+      ],
+      "meaning": [
+        "mulut",
+        "pintu masuk"
+      ],
+      "examples": [
+        {
+          "word": "口",
+          "reading": "くち",
+          "meaning": "mulut"
+        },
+        {
+          "word": "入口",
+          "reading": "いりぐち",
+          "meaning": "pintu masuk"
+        }
+      ],
+      "strokeCount": 3,
+      "radical": {
+        "character": "口",
+        "meaning": "mulut"
+      }
+    },
+    {
+      "kanji": "目",
+      "onyomi": [
+        "モク",
+        "ボク"
+      ],
+      "kunyomi": [
+        "め"
+      ],
+      "meaning": [
+        "mata"
+      ],
+      "examples": [
+        {
+          "word": "目",
+          "reading": "め",
+          "meaning": "mata"
+        },
+        {
+          "word": "目次",
+          "reading": "もくじ",
+          "meaning": "daftar isi"
+        }
+      ],
+      "strokeCount": 5,
+      "radical": {
+        "character": "目",
+        "meaning": "mata"
+      }
+    },
+    {
+      "kanji": "耳",
+      "onyomi": [
+        "ジ"
+      ],
+      "kunyomi": [
+        "みみ"
+      ],
+      "meaning": [
+        "telinga"
+      ],
+      "examples": [
+        {
+          "word": "耳",
+          "reading": "みみ",
+          "meaning": "telinga"
+        },
+        {
+          "word": "耳せん",
+          "reading": "みみせん",
+          "meaning": "penyumbat telinga"
+        }
+      ],
+      "strokeCount": 6,
+      "radical": {
+        "character": "耳",
+        "meaning": "telinga"
+      }
+    },
+    {
+      "kanji": "手",
+      "onyomi": [
+        "シュ"
+      ],
+      "kunyomi": [
+        "て",
+        "た"
+      ],
+      "meaning": [
+        "tangan"
+      ],
+      "examples": [
+        {
+          "word": "手",
+          "reading": "て",
+          "meaning": "tangan"
+        },
+        {
+          "word": "上手",
+          "reading": "じょうず",
+          "meaning": "mahir"
+        }
+      ],
+      "strokeCount": 4,
+      "radical": {
+        "character": "手",
+        "meaning": "tangan"
+      }
+    },
+    {
+      "kanji": "足",
+      "onyomi": [
+        "ソク"
+      ],
+      "kunyomi": [
+        "あし",
+        "た(りる)",
+        "た(す)"
+      ],
+      "meaning": [
+        "kaki",
+        "cukup"
+      ],
+      "examples": [
+        {
+          "word": "足",
+          "reading": "あし",
+          "meaning": "kaki"
+        },
+        {
+          "word": "足りる",
+          "reading": "たりる",
+          "meaning": "cukup"
+        }
+      ],
+      "strokeCount": 7,
+      "radical": {
+        "character": "足",
+        "meaning": "kaki"
+      }
+    },
+    {
+      "kanji": "力",
+      "onyomi": [
+        "リョク",
+        "リキ"
+      ],
+      "kunyomi": [
+        "ちから"
+      ],
+      "meaning": [
+        "kekuatan"
+      ],
+      "examples": [
+        {
+          "word": "力",
+          "reading": "ちから",
+          "meaning": "kekuatan"
+        },
+        {
+          "word": "力持ち",
+          "reading": "ちからもち",
+          "meaning": "kuat"
+        }
+      ],
+      "strokeCount": 2,
+      "radical": {
+        "character": "力",
+        "meaning": "tenaga"
+      }
+    },
+    {
+      "kanji": "山",
+      "onyomi": [
+        "サン"
+      ],
+      "kunyomi": [
+        "やま"
+      ],
+      "meaning": [
+        "gunung"
+      ],
+      "examples": [
+        {
+          "word": "山",
+          "reading": "やま",
+          "meaning": "gunung"
+        },
+        {
+          "word": "富士山",
+          "reading": "ふじさん",
+          "meaning": "Gunung Fuji"
+        }
+      ],
+      "strokeCount": 3,
+      "radical": {
+        "character": "山",
+        "meaning": "gunung"
+      }
+    },
+    {
+      "kanji": "川",
+      "onyomi": [
+        "セン"
+      ],
+      "kunyomi": [
+        "かわ"
+      ],
+      "meaning": [
+        "sungai"
+      ],
+      "examples": [
+        {
+          "word": "川",
+          "reading": "かわ",
+          "meaning": "sungai"
+        },
+        {
+          "word": "川口",
+          "reading": "かわぐち",
+          "meaning": "muara"
+        }
+      ],
+      "strokeCount": 3,
+      "radical": {
+        "character": "川",
+        "meaning": "sungai"
+      }
+    },
+    {
+      "kanji": "田",
+      "onyomi": [
+        "デン"
+      ],
+      "kunyomi": [
+        "た"
+      ],
+      "meaning": [
+        "sawah"
+      ],
+      "examples": [
+        {
+          "word": "田んぼ",
+          "reading": "たんぼ",
+          "meaning": "sawah"
+        },
+        {
+          "word": "山田",
+          "reading": "やまだ",
+          "meaning": "Yamada"
+        }
+      ],
+      "strokeCount": 5,
+      "radical": {
+        "character": "田",
+        "meaning": "sawah"
+      }
+    },
+    {
+      "kanji": "天",
+      "onyomi": [
+        "テン"
+      ],
+      "kunyomi": [
+        "あめ",
+        "あま"
+      ],
+      "meaning": [
+        "langit",
+        "surga"
+      ],
+      "examples": [
+        {
+          "word": "天気",
+          "reading": "てんき",
+          "meaning": "cuaca"
+        },
+        {
+          "word": "天国",
+          "reading": "てんごく",
+          "meaning": "surga"
+        }
+      ],
+      "strokeCount": 4,
+      "radical": {
+        "character": "大",
+        "meaning": "besar"
+      }
+    },
+    {
+      "kanji": "気",
+      "onyomi": [
+        "キ",
+        "ケ"
+      ],
+      "kunyomi": [],
+      "meaning": [
+        "semangat",
+        "udara",
+        "perasaan"
+      ],
+      "examples": [
+        {
+          "word": "天気",
+          "reading": "てんき",
+          "meaning": "cuaca"
+        },
+        {
+          "word": "元気",
+          "reading": "げんき",
+          "meaning": "sehat"
+        }
+      ],
+      "strokeCount": 6,
+      "radical": {
+        "character": "气",
+        "meaning": "uap"
+      }
+    },
+    {
+      "kanji": "雨",
+      "onyomi": [
+        "ウ"
+      ],
+      "kunyomi": [
+        "あめ",
+        "あま"
+      ],
+      "meaning": [
+        "hujan"
+      ],
+      "examples": [
+        {
+          "word": "雨",
+          "reading": "あめ",
+          "meaning": "hujan"
+        },
+        {
+          "word": "大雨",
+          "reading": "おおあめ",
+          "meaning": "hujan lebat"
+        }
+      ],
+      "strokeCount": 8,
+      "radical": {
+        "character": "雨",
+        "meaning": "hujan"
+      }
+    },
+    {
+      "kanji": "車",
+      "onyomi": [
+        "シャ"
+      ],
+      "kunyomi": [
+        "くるま"
+      ],
+      "meaning": [
+        "kendaraan",
+        "mobil"
+      ],
+      "examples": [
+        {
+          "word": "車",
+          "reading": "くるま",
+          "meaning": "mobil"
+        },
+        {
+          "word": "電車",
+          "reading": "でんしゃ",
+          "meaning": "kereta listrik"
+        }
+      ],
+      "strokeCount": 7,
+      "radical": {
+        "character": "車",
+        "meaning": "kendaraan"
+      }
+    },
+    {
+      "kanji": "駅",
+      "onyomi": [
+        "エキ"
+      ],
+      "kunyomi": [],
+      "meaning": [
+        "stasiun"
+      ],
+      "examples": [
+        {
+          "word": "駅",
+          "reading": "えき",
+          "meaning": "stasiun"
+        },
+        {
+          "word": "駅前",
+          "reading": "えきまえ",
+          "meaning": "depan stasiun"
+        }
+      ],
+      "strokeCount": 14,
+      "radical": {
+        "character": "馬",
+        "meaning": "kuda"
+      }
+    },
+    {
+      "kanji": "道",
+      "onyomi": [
+        "ドウ",
+        "トウ"
+      ],
+      "kunyomi": [
+        "みち"
+      ],
+      "meaning": [
+        "jalan",
+        "cara"
+      ],
+      "examples": [
+        {
+          "word": "道",
+          "reading": "みち",
+          "meaning": "jalan"
+        },
+        {
+          "word": "道路",
+          "reading": "どうろ",
+          "meaning": "jalan raya"
+        }
+      ],
+      "strokeCount": 12,
+      "radical": {
+        "character": "辶",
+        "meaning": "jalan"
+      }
+    },
+    {
+      "kanji": "国",
+      "onyomi": [
+        "コク"
+      ],
+      "kunyomi": [
+        "くに"
+      ],
+      "meaning": [
+        "negara"
+      ],
+      "examples": [
+        {
+          "word": "国",
+          "reading": "くに",
+          "meaning": "negara"
+        },
+        {
+          "word": "外国",
+          "reading": "がいこく",
+          "meaning": "negara asing"
+        }
+      ],
+      "strokeCount": 8,
+      "radical": {
+        "character": "囗",
+        "meaning": "kepungan"
+      }
+    },
+    {
+      "kanji": "語",
+      "onyomi": [
+        "ゴ"
+      ],
+      "kunyomi": [
+        "かた(る)",
+        "かた(らう)"
+      ],
+      "meaning": [
+        "bahasa",
+        "kata"
+      ],
+      "examples": [
+        {
+          "word": "日本語",
+          "reading": "にほんご",
+          "meaning": "bahasa Jepang"
+        },
+        {
+          "word": "英語",
+          "reading": "えいご",
+          "meaning": "bahasa Inggris"
+        }
+      ],
+      "strokeCount": 14,
+      "radical": {
+        "character": "言",
+        "meaning": "ucapan"
+      }
+    },
+    {
+      "kanji": "英",
+      "onyomi": [
+        "エイ"
+      ],
+      "kunyomi": [],
+      "meaning": [
+        "Inggris",
+        "unggul"
+      ],
+      "examples": [
+        {
+          "word": "英語",
+          "reading": "えいご",
+          "meaning": "bahasa Inggris"
+        },
+        {
+          "word": "英国",
+          "reading": "えいこく",
+          "meaning": "Britania"
+        }
+      ],
+      "strokeCount": 8,
+      "radical": {
+        "character": "艹",
+        "meaning": "rumput"
+      }
+    },
+    {
+      "kanji": "話",
+      "onyomi": [
+        "ワ"
+      ],
+      "kunyomi": [
+        "はな(す)",
+        "はなし"
+      ],
+      "meaning": [
+        "bicara",
+        "cerita"
+      ],
+      "examples": [
+        {
+          "word": "話す",
+          "reading": "はなす",
+          "meaning": "berbicara"
+        },
+        {
+          "word": "電話",
+          "reading": "でんわ",
+          "meaning": "telepon"
+        }
+      ],
+      "strokeCount": 13,
+      "radical": {
+        "character": "言",
+        "meaning": "ucapan"
+      }
+    },
+    {
+      "kanji": "食",
+      "onyomi": [
+        "ショク",
+        "ジキ"
+      ],
+      "kunyomi": [
+        "た(べる)",
+        "く(う)"
+      ],
+      "meaning": [
+        "makan",
+        "makanan"
+      ],
+      "examples": [
+        {
+          "word": "食べる",
+          "reading": "たべる",
+          "meaning": "makan"
+        },
+        {
+          "word": "食事",
+          "reading": "しょくじ",
+          "meaning": "hidangan"
+        }
+      ],
+      "strokeCount": 9,
+      "radical": {
+        "character": "食",
+        "meaning": "makan"
+      }
+    },
+    {
+      "kanji": "飲",
+      "onyomi": [
+        "イン"
+      ],
+      "kunyomi": [
+        "の(む)"
+      ],
+      "meaning": [
+        "minum"
+      ],
+      "examples": [
+        {
+          "word": "飲む",
+          "reading": "のむ",
+          "meaning": "minum"
+        },
+        {
+          "word": "飲み物",
+          "reading": "のみもの",
+          "meaning": "minuman"
+        }
+      ],
+      "strokeCount": 12,
+      "radical": {
+        "character": "食",
+        "meaning": "makan"
+      }
+    },
+    {
+      "kanji": "見",
+      "onyomi": [
+        "ケン"
+      ],
+      "kunyomi": [
+        "み(る)",
+        "み(える)",
+        "み(せる)"
+      ],
+      "meaning": [
+        "melihat"
+      ],
+      "examples": [
+        {
+          "word": "見る",
+          "reading": "みる",
+          "meaning": "melihat"
+        },
+        {
+          "word": "見学",
+          "reading": "けんがく",
+          "meaning": "kunjungan belajar"
+        }
+      ],
+      "strokeCount": 7,
+      "radical": {
+        "character": "見",
+        "meaning": "melihat"
+      }
+    },
+    {
+      "kanji": "行",
+      "onyomi": [
+        "コウ",
+        "ギョウ"
+      ],
+      "kunyomi": [
+        "い(く)",
+        "ゆ(く)",
+        "おこな(う)"
+      ],
+      "meaning": [
+        "pergi",
+        "melakukan"
+      ],
+      "examples": [
+        {
+          "word": "行く",
+          "reading": "いく",
+          "meaning": "pergi"
+        },
+        {
+          "word": "銀行",
+          "reading": "ぎんこう",
+          "meaning": "bank"
+        }
+      ],
+      "strokeCount": 6,
+      "radical": {
+        "character": "行",
+        "meaning": "berjalan"
+      }
+    },
+    {
+      "kanji": "来",
+      "onyomi": [
+        "ライ"
+      ],
+      "kunyomi": [
+        "く(る)",
+        "きた(る)",
+        "き(たす)"
+      ],
+      "meaning": [
+        "datang"
+      ],
+      "examples": [
+        {
+          "word": "来る",
+          "reading": "くる",
+          "meaning": "datang"
+        },
+        {
+          "word": "来週",
+          "reading": "らいしゅう",
+          "meaning": "minggu depan"
+        }
+      ],
+      "strokeCount": 7,
+      "radical": {
+        "character": "人",
+        "meaning": "orang"
+      }
+    },
+    {
+      "kanji": "入",
+      "onyomi": [
+        "ニュウ"
+      ],
+      "kunyomi": [
+        "はい(る)",
+        "い(れる)"
+      ],
+      "meaning": [
+        "masuk"
+      ],
+      "examples": [
+        {
+          "word": "入る",
+          "reading": "はいる",
+          "meaning": "masuk"
+        },
+        {
+          "word": "入口",
+          "reading": "いりぐち",
+          "meaning": "pintu masuk"
+        }
+      ],
+      "strokeCount": 2,
+      "radical": {
+        "character": "入",
+        "meaning": "masuk"
+      }
+    },
+    {
+      "kanji": "出",
+      "onyomi": [
+        "シュツ",
+        "スイ"
+      ],
+      "kunyomi": [
+        "で(る)",
+        "だ(す)"
+      ],
+      "meaning": [
+        "keluar",
+        "mengeluarkan"
+      ],
+      "examples": [
+        {
+          "word": "出る",
+          "reading": "でる",
+          "meaning": "keluar"
+        },
+        {
+          "word": "出口",
+          "reading": "でぐち",
+          "meaning": "pintu keluar"
+        }
+      ],
+      "strokeCount": 5,
+      "radical": {
+        "character": "凵",
+        "meaning": "wadah terbuka"
+      }
+    },
+    {
+      "kanji": "休",
+      "onyomi": [
+        "キュウ"
+      ],
+      "kunyomi": [
+        "やす(む)",
+        "やす(まる)"
+      ],
+      "meaning": [
+        "istirahat"
+      ],
+      "examples": [
+        {
+          "word": "休む",
+          "reading": "やすむ",
+          "meaning": "beristirahat"
+        },
+        {
+          "word": "休日",
+          "reading": "きゅうじつ",
+          "meaning": "hari libur"
+        }
+      ],
+      "strokeCount": 6,
+      "radical": {
+        "character": "人",
+        "meaning": "orang"
+      }
+    },
+    {
+      "kanji": "買",
+      "onyomi": [
+        "バイ"
+      ],
+      "kunyomi": [
+        "か(う)"
+      ],
+      "meaning": [
+        "membeli"
+      ],
+      "examples": [
+        {
+          "word": "買う",
+          "reading": "かう",
+          "meaning": "membeli"
+        },
+        {
+          "word": "買い物",
+          "reading": "かいもの",
+          "meaning": "belanja"
+        }
+      ],
+      "strokeCount": 12,
+      "radical": {
+        "character": "貝",
+        "meaning": "kerang"
+      }
+    },
+    {
+      "kanji": "読",
+      "onyomi": [
+        "ドク",
+        "トク",
+        "トウ"
+      ],
+      "kunyomi": [
+        "よ(む)"
+      ],
+      "meaning": [
+        "membaca"
+      ],
+      "examples": [
+        {
+          "word": "読む",
+          "reading": "よむ",
+          "meaning": "membaca"
+        },
+        {
+          "word": "読書",
+          "reading": "どくしょ",
+          "meaning": "membaca buku"
+        }
+      ],
+      "strokeCount": 14,
+      "radical": {
+        "character": "言",
+        "meaning": "ucapan"
+      }
+    },
+    {
+      "kanji": "書",
+      "onyomi": [
+        "ショ"
+      ],
+      "kunyomi": [
+        "か(く)"
+      ],
+      "meaning": [
+        "menulis"
+      ],
+      "examples": [
+        {
+          "word": "書く",
+          "reading": "かく",
+          "meaning": "menulis"
+        },
+        {
+          "word": "辞書",
+          "reading": "じしょ",
+          "meaning": "kamus"
+        }
+      ],
+      "strokeCount": 10,
+      "radical": {
+        "character": "曰",
+        "meaning": "berkata"
+      }
+    },
+    {
+      "kanji": "聞",
+      "onyomi": [
+        "ブン",
+        "モン"
+      ],
+      "kunyomi": [
+        "き(く)",
+        "き(こえる)"
+      ],
+      "meaning": [
+        "mendengar",
+        "bertanya"
+      ],
+      "examples": [
+        {
+          "word": "聞く",
+          "reading": "きく",
+          "meaning": "mendengar/bertanya"
+        },
+        {
+          "word": "新聞",
+          "reading": "しんぶん",
+          "meaning": "koran"
+        }
+      ],
+      "strokeCount": 14,
+      "radical": {
+        "character": "耳",
+        "meaning": "telinga"
+      }
+    },
+    {
+      "kanji": "言",
+      "onyomi": [
+        "ゲン",
+        "ゴン"
+      ],
+      "kunyomi": [
+        "い(う)",
+        "こと"
+      ],
+      "meaning": [
+        "berkata",
+        "kata"
+      ],
+      "examples": [
+        {
+          "word": "言う",
+          "reading": "いう",
+          "meaning": "berkata"
+        },
+        {
+          "word": "言葉",
+          "reading": "ことば",
+          "meaning": "kata-kata"
+        }
+      ],
+      "strokeCount": 7,
+      "radical": {
+        "character": "言",
+        "meaning": "ucapan"
+      }
+    }
+  ]
+}

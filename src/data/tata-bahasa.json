@@ -1,0 +1,1128 @@
+{
+  "schemaVersion": "1.0",
+  "dataset": "tata-bahasa",
+  "language": "id",
+  "level": "N5",
+  "sourceNotes": [
+    "Pokok belajar ini disusun sebagai panduan pemula bergaya N5; cakupan N5 yang dipakai lembaga atau buku ajar dapat berbeda.",
+    "Contoh dan penjelasan ditulis orisinal. Bacaan furigana diberikan dalam kana lengkap agar mudah dipakai oleh UI tanpa markup ruby.",
+    "Pola partikel dan lokasi merujuk pada penjelasan materi pemula Japan Foundation IRODORI; lihat catatan sumber proyek untuk pengembangan lanjutan."
+  ],
+  "items": [
+    {
+      "id": "noun-desu",
+      "title": "Kalimat nomina dengan です",
+      "level": "N5",
+      "category": "kalimat dasar",
+      "explanation": "です membuat pernyataan sopan setelah nomina atau keterangan. Bentuk negatif dan lampau memakai じゃありません dan でした.",
+      "patterns": "N は N です。 / N は N じゃありません。 / N は N でした。",
+      "examples": [
+        {
+          "japanese": "私は学生です。",
+          "furigana": "わたしはがくせいです。",
+          "romaji": "Watashi wa gakusei desu.",
+          "translation": "Saya pelajar."
+        },
+        {
+          "japanese": "田中さんは先生じゃありません。",
+          "furigana": "たなかさんはせんせいじゃありません。",
+          "romaji": "Tanaka-san wa sensei ja arimasen.",
+          "translation": "Tanaka bukan guru."
+        },
+        {
+          "japanese": "昨日は休みでした。",
+          "furigana": "きのうはやすみでした。",
+          "romaji": "Kinou wa yasumi deshita.",
+          "translation": "Kemarin hari libur."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "私は学生ですか？ dipakai untuk pernyataan.",
+          "correct": "私は学生です。",
+          "explanation": "Tanda tanya dan か mengubah pernyataan menjadi pertanyaan."
+        },
+        {
+          "incorrect": "学生だです。",
+          "correct": "学生です。",
+          "explanation": "Jangan menambahkan だ sebelum です."
+        }
+      ]
+    },
+    {
+      "id": "particle-wa",
+      "title": "Partikel は: topik kalimat",
+      "level": "N5",
+      "category": "partikel",
+      "explanation": "は menandai hal yang sedang dibicarakan. Walau ditulis は, partikel ini dibaca wa. Topik tidak selalu sama dengan pelaku tindakan.",
+      "patterns": "Topik は informasi。",
+      "examples": [
+        {
+          "japanese": "私はインドネシア人です。",
+          "furigana": "わたしはインドネシアじんです。",
+          "romaji": "Watashi wa Indoneshia-jin desu.",
+          "translation": "Saya orang Indonesia."
+        },
+        {
+          "japanese": "今日は暑いです。",
+          "furigana": "きょうはあついです。",
+          "romaji": "Kyou wa atsui desu.",
+          "translation": "Hari ini panas."
+        },
+        {
+          "japanese": "この本はおもしろいです。",
+          "furigana": "このほんはおもしろいです。",
+          "romaji": "Kono hon wa omoshiroi desu.",
+          "translation": "Buku ini menarik."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "Membaca は sebagai ha ketika menjadi partikel.",
+          "correct": "Partikel は dibaca wa.",
+          "explanation": "Bentuk tulisnya tetap は; bunyi ha berlaku saat は menjadi bagian kata."
+        },
+        {
+          "incorrect": "Menambahkan は pada setiap nomina.",
+          "correct": "Pilih satu topik yang relevan dan hilangkan subjek yang sudah jelas.",
+          "explanation": "Bahasa Jepang sering menghilangkan unsur yang dapat dipahami dari konteks."
+        }
+      ]
+    },
+    {
+      "id": "particle-ga",
+      "title": "Partikel が: subjek dan fokus",
+      "level": "N5",
+      "category": "partikel",
+      "explanation": "が menandai subjek yang diperkenalkan atau menjadi fokus. が juga lazim dengan あります／います, 好き, dan わかる. Pemilihan は atau が bergantung konteks.",
+      "patterns": "Subjek/fokus が predikat。 / N が好きです。",
+      "examples": [
+        {
+          "japanese": "猫がいます。",
+          "furigana": "ねこがいます。",
+          "romaji": "Neko ga imasu.",
+          "translation": "Ada kucing."
+        },
+        {
+          "japanese": "だれが来ますか。",
+          "furigana": "だれがきますか。",
+          "romaji": "Dare ga kimasu ka.",
+          "translation": "Siapa yang datang?"
+        },
+        {
+          "japanese": "私は日本語が好きです。",
+          "furigana": "わたしはにほんごがすきです。",
+          "romaji": "Watashi wa nihongo ga suki desu.",
+          "translation": "Saya suka bahasa Jepang."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "私は日本語を好きです。",
+          "correct": "私は日本語が好きです。",
+          "explanation": "好き adalah kata sifat-na; hal yang disukai umumnya ditandai が."
+        },
+        {
+          "incorrect": "Menganggap が selalu dapat ditukar dengan は.",
+          "correct": "Gunakan が untuk subjek/fokus baru; gunakan は untuk topik atau kontras.",
+          "explanation": "Perbedaan ini bergantung informasi yang sedang disampaikan."
+        }
+      ]
+    },
+    {
+      "id": "particle-o",
+      "title": "Partikel を: objek langsung",
+      "level": "N5",
+      "category": "partikel",
+      "explanation": "を menandai objek yang langsung dikenai tindakan. Sebagai partikel, を umumnya diucapkan o.",
+      "patterns": "Objek を kata kerja transitif。",
+      "examples": [
+        {
+          "japanese": "水を飲みます。",
+          "furigana": "みずをのみます。",
+          "romaji": "Mizu o nomimasu.",
+          "translation": "Saya minum air."
+        },
+        {
+          "japanese": "本を読みます。",
+          "furigana": "ほんをよみます。",
+          "romaji": "Hon o yomimasu.",
+          "translation": "Saya membaca buku."
+        },
+        {
+          "japanese": "毎朝パンを食べます。",
+          "furigana": "まいあさぱんをたべます。",
+          "romaji": "Maiasa pan o tabemasu.",
+          "translation": "Saya makan roti setiap pagi."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "水が飲みます。",
+          "correct": "水を飲みます。",
+          "explanation": "Air adalah objek dari tindakan minum."
+        },
+        {
+          "incorrect": "Mengucapkan partikel を sebagai wo dalam percakapan biasa.",
+          "correct": "Partikel を lazim diucapkan o.",
+          "explanation": "Ejaan partikel dipertahankan sebagai を."
+        }
+      ]
+    },
+    {
+      "id": "particle-ni",
+      "title": "Partikel に: waktu dan tujuan",
+      "level": "N5",
+      "category": "partikel",
+      "explanation": "に dapat menandai waktu tertentu, tujuan kedatangan, atau lokasi keberadaan. Pemakaiannya bergantung pada jenis predikat.",
+      "patterns": "Waktu に V。 / Tempat に 行く・来る。 / Tempat に ある・いる。",
+      "examples": [
+        {
+          "japanese": "七時に起きます。",
+          "furigana": "しちじにおきます。",
+          "romaji": "Shichiji ni okimasu.",
+          "translation": "Saya bangun pukul tujuh."
+        },
+        {
+          "japanese": "学校に行きます。",
+          "furigana": "がっこうにいきます。",
+          "romaji": "Gakkou ni ikimasu.",
+          "translation": "Saya pergi ke sekolah."
+        },
+        {
+          "japanese": "部屋に猫がいます。",
+          "furigana": "へやにねこがいます。",
+          "romaji": "Heya ni neko ga imasu.",
+          "translation": "Ada kucing di kamar."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "七時で起きます。",
+          "correct": "七時に起きます。",
+          "explanation": "Waktu yang spesifik biasanya memakai に."
+        },
+        {
+          "incorrect": "公園にサッカーをします。",
+          "correct": "公園でサッカーをします。",
+          "explanation": "Tempat berlangsungnya tindakan memakai で; に menandai lokasi keberadaan atau tujuan."
+        }
+      ]
+    },
+    {
+      "id": "particle-de",
+      "title": "Partikel で: tempat tindakan dan alat",
+      "level": "N5",
+      "category": "partikel",
+      "explanation": "で menandai tempat suatu kegiatan berlangsung atau alat/bahasa yang dipakai. Untuk lokasi keberadaan gunakan に.",
+      "patterns": "Tempat tindakan で V。 / Alat atau bahasa で V。",
+      "examples": [
+        {
+          "japanese": "図書館で勉強します。",
+          "furigana": "としょかんでべんきょうします。",
+          "romaji": "Toshokan de benkyou shimasu.",
+          "translation": "Saya belajar di perpustakaan."
+        },
+        {
+          "japanese": "箸で食べます。",
+          "furigana": "はしでたべます。",
+          "romaji": "Hashi de tabemasu.",
+          "translation": "Saya makan dengan sumpit."
+        },
+        {
+          "japanese": "日本語で話します。",
+          "furigana": "にほんごではなします。",
+          "romaji": "Nihongo de hanashimasu.",
+          "translation": "Saya berbicara dalam bahasa Jepang."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "図書館に勉強します。",
+          "correct": "図書館で勉強します。",
+          "explanation": "Belajar adalah tindakan yang berlangsung di tempat itu."
+        },
+        {
+          "incorrect": "家で猫がいます。",
+          "correct": "家に猫がいます。",
+          "explanation": "Untuk menyatakan keberadaan, gunakan に."
+        }
+      ]
+    },
+    {
+      "id": "particle-e",
+      "title": "Partikel へ: arah tujuan",
+      "level": "N5",
+      "category": "partikel",
+      "explanation": "へ menandai arah gerak menuju suatu tempat. Sebagai partikel, へ dibaca e. Dalam banyak kalimat gerak, に juga dapat menandai tujuan.",
+      "patterns": "Tempat へ 行く／来る／帰る。",
+      "examples": [
+        {
+          "japanese": "日本へ行きます。",
+          "furigana": "にほんへいきます。",
+          "romaji": "Nihon e ikimasu.",
+          "translation": "Saya pergi ke Jepang."
+        },
+        {
+          "japanese": "友達はうちへ来ます。",
+          "furigana": "ともだちはうちへきます。",
+          "romaji": "Tomodachi wa uchi e kimasu.",
+          "translation": "Teman datang ke rumah."
+        },
+        {
+          "japanese": "六時に家へ帰ります。",
+          "furigana": "ろくじにうちへかえります。",
+          "romaji": "Rokuji ni uchi e kaerimasu.",
+          "translation": "Saya pulang ke rumah pukul enam."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "Membaca partikel へ sebagai he.",
+          "correct": "Partikel へ dibaca e.",
+          "explanation": "Bunyi he digunakan ketika へ merupakan bagian kata, bukan partikel arah."
+        },
+        {
+          "incorrect": "学校で行きます untuk menyatakan tujuan.",
+          "correct": "学校へ行きます。",
+          "explanation": "へ menunjukkan arah tujuan; で menunjukkan tempat tindakan atau alat."
+        }
+      ]
+    },
+    {
+      "id": "particle-no",
+      "title": "Partikel の: kepemilikan dan penjelas nomina",
+      "level": "N5",
+      "category": "partikel",
+      "explanation": "の menghubungkan dua nomina. Hubungannya dapat menunjukkan kepemilikan, asal, jenis, atau keterangan.",
+      "patterns": "N1 の N2。",
+      "examples": [
+        {
+          "japanese": "これは私の本です。",
+          "furigana": "これはわたしのほんです。",
+          "romaji": "Kore wa watashi no hon desu.",
+          "translation": "Ini buku saya."
+        },
+        {
+          "japanese": "日本語の先生です。",
+          "furigana": "にほんごのせんせいです。",
+          "romaji": "Nihongo no sensei desu.",
+          "translation": "Guru bahasa Jepang."
+        },
+        {
+          "japanese": "東京の大学で勉強します。",
+          "furigana": "とうきょうのだいがくでべんきょうします。",
+          "romaji": "Toukyou no daigaku de benkyou shimasu.",
+          "translation": "Saya belajar di universitas di Tokyo."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "私本です。",
+          "correct": "私の本です。",
+          "explanation": "の diperlukan untuk menghubungkan nomina pemilik dan benda."
+        },
+        {
+          "incorrect": "日本語先生です.",
+          "correct": "日本語の先生です。",
+          "explanation": "Gunakan の untuk menerangkan jenis atau bidang nomina."
+        }
+      ]
+    },
+    {
+      "id": "particle-to-ya",
+      "title": "Partikel と dan や: menyebutkan benda",
+      "level": "N5",
+      "category": "partikel",
+      "explanation": "と menghubungkan daftar yang lengkap atau berarti bersama seseorang. や menyebut beberapa contoh dari daftar yang belum tentu lengkap.",
+      "patterns": "N1 と N2。 / N1 や N2 (など)。 / Orang と V。",
+      "examples": [
+        {
+          "japanese": "りんごとバナナを買いました。",
+          "furigana": "りんごとばななをかいました。",
+          "romaji": "Ringo to banana o kaimashita.",
+          "translation": "Saya membeli apel dan pisang."
+        },
+        {
+          "japanese": "机の上に本やノートがあります。",
+          "furigana": "つくえのうえにほんやのーとがあります。",
+          "romaji": "Tsukue no ue ni hon ya nooto ga arimasu.",
+          "translation": "Di atas meja ada buku, buku catatan, dan sebagainya."
+        },
+        {
+          "japanese": "友達と映画を見ます。",
+          "furigana": "ともだちとえいがをみます。",
+          "romaji": "Tomodachi to eiga o mimasu.",
+          "translation": "Saya menonton film bersama teman."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "Memakai や untuk menyatakan daftar yang pasti hanya dua benda.",
+          "correct": "Gunakan と untuk daftar lengkap.",
+          "explanation": "や memberi kesan bahwa masih ada contoh lain."
+        },
+        {
+          "incorrect": "Mengartikan と selalu sebagai “dan”.",
+          "correct": "Dalam 友達と, と berarti “bersama”.",
+          "explanation": "Makna と ditentukan oleh pola kalimat."
+        }
+      ]
+    },
+    {
+      "id": "particle-mo",
+      "title": "Partikel も: juga",
+      "level": "N5",
+      "category": "partikel",
+      "explanation": "も menggantikan partikel topik atau subjek untuk menyatakan bahwa hal yang sama berlaku juga.",
+      "patterns": "N も predikat。",
+      "examples": [
+        {
+          "japanese": "私も学生です。",
+          "furigana": "わたしもがくせいです。",
+          "romaji": "Watashi mo gakusei desu.",
+          "translation": "Saya juga pelajar."
+        },
+        {
+          "japanese": "田中さんも来ます。",
+          "furigana": "たなかさんもきます。",
+          "romaji": "Tanaka-san mo kimasu.",
+          "translation": "Tanaka juga datang."
+        },
+        {
+          "japanese": "コーヒーも飲みます。",
+          "furigana": "こーひーものみます。",
+          "romaji": "Koohii mo nomimasu.",
+          "translation": "Saya juga minum kopi."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "私もは学生です。",
+          "correct": "私も学生です。",
+          "explanation": "も menggantikan は; keduanya tidak dipakai berurutan dalam pola ini."
+        },
+        {
+          "incorrect": "本をも読みます dalam pemakaian dasar.",
+          "correct": "本も読みます。",
+          "explanation": "も biasanya menggantikan を pada objek yang berarti “juga”."
+        }
+      ]
+    },
+    {
+      "id": "particle-kara-made",
+      "title": "Partikel から dan まで: rentang",
+      "level": "N5",
+      "category": "partikel",
+      "explanation": "から menandai titik awal, sedangkan まで menandai batas akhir waktu atau tempat. Keduanya dapat dipakai bersama atau sendiri-sendiri.",
+      "patterns": "Awal から akhir まで。",
+      "examples": [
+        {
+          "japanese": "九時から五時まで働きます。",
+          "furigana": "くじからごじまではたらきます。",
+          "romaji": "Kuji kara goji made hatarakimasu.",
+          "translation": "Saya bekerja dari pukul sembilan sampai pukul lima."
+        },
+        {
+          "japanese": "東京から大阪まで新幹線で行きます。",
+          "furigana": "とうきょうからおおさかまでしんかんせんでいきます。",
+          "romaji": "Toukyou kara Oosaka made shinkansen de ikimasu.",
+          "translation": "Saya pergi dari Tokyo ke Osaka dengan shinkansen."
+        },
+        {
+          "japanese": "授業は月曜日からです。",
+          "furigana": "じゅぎょうはげつようびからです。",
+          "romaji": "Jugyou wa getsuyoubi kara desu.",
+          "translation": "Pelajaran dimulai hari Senin."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "Menggunakan まで untuk titik awal.",
+          "correct": "Gunakan から untuk titik awal.",
+          "explanation": "Urutannya adalah から (dari) lalu まで (sampai)."
+        }
+      ]
+    },
+    {
+      "id": "existence",
+      "title": "あります dan います: menyatakan keberadaan",
+      "level": "N5",
+      "category": "kata kerja",
+      "explanation": "あります dipakai untuk benda dan tumbuhan; います dipakai untuk manusia dan hewan. Lokasi keberadaan ditandai に.",
+      "patterns": "Tempat に benda が あります。 / Tempat に makhluk hidup が います。",
+      "examples": [
+        {
+          "japanese": "机の上に本があります。",
+          "furigana": "つくえのうえにほんがあります。",
+          "romaji": "Tsukue no ue ni hon ga arimasu.",
+          "translation": "Ada buku di atas meja."
+        },
+        {
+          "japanese": "公園に子どもがいます。",
+          "furigana": "こうえんにこどもがいます。",
+          "romaji": "Kouen ni kodomo ga imasu.",
+          "translation": "Ada anak-anak di taman."
+        },
+        {
+          "japanese": "駅の近くに銀行があります。",
+          "furigana": "えきのちかくにぎんこうがあります。",
+          "romaji": "Eki no chikaku ni ginkou ga arimasu.",
+          "translation": "Ada bank dekat stasiun."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "犬があります。",
+          "correct": "犬がいます。",
+          "explanation": "Anjing adalah makhluk hidup, jadi gunakan います."
+        },
+        {
+          "incorrect": "部屋で本があります。",
+          "correct": "部屋に本があります。",
+          "explanation": "Lokasi keberadaan memakai に."
+        }
+      ]
+    },
+    {
+      "id": "ko-so-a-do",
+      "title": "Kata tunjuk こ・そ・あ・ど",
+      "level": "N5",
+      "category": "kata tunjuk",
+      "explanation": "この／その／あの menerangkan nomina dan harus diikuti nomina. これ／それ／あれ dapat berdiri sendiri. どれ dan どの dipakai untuk bertanya.",
+      "patterns": "これ／それ／あれ。 / この／その／あの + N。 / どれ／どの + N。",
+      "examples": [
+        {
+          "japanese": "これは辞書です。",
+          "furigana": "これはじしょです。",
+          "romaji": "Kore wa jisho desu.",
+          "translation": "Ini kamus."
+        },
+        {
+          "japanese": "そのかばんは私のです。",
+          "furigana": "そのかばんはわたしのです。",
+          "romaji": "Sono kaban wa watashi no desu.",
+          "translation": "Tas itu milik saya."
+        },
+        {
+          "japanese": "どの電車に乗りますか。",
+          "furigana": "どのでんしゃにのりますか。",
+          "romaji": "Dono densha ni norimasu ka.",
+          "translation": "Anda naik kereta yang mana?"
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "このは本です。",
+          "correct": "これは本です。 atau この本です。",
+          "explanation": "この harus diikuti nomina; これ dapat berdiri sendiri."
+        },
+        {
+          "incorrect": "どれ本ですか。",
+          "correct": "どの本ですか。",
+          "explanation": "どの menerangkan nomina, sedangkan どれ tidak diikuti nomina."
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Pertanyaan dengan か dan kata tanya",
+      "level": "N5",
+      "category": "kalimat dasar",
+      "explanation": "Tambahkan か pada akhir kalimat sopan untuk membentuk pertanyaan. Kata tanya seperti 何, だれ, どこ, dan いつ menempati posisi unsur yang ditanyakan.",
+      "patterns": "Kalimat sopan か。 / Kata tanya + partikel yang sesuai。",
+      "examples": [
+        {
+          "japanese": "これは何ですか。",
+          "furigana": "これはなんですか。",
+          "romaji": "Kore wa nan desu ka.",
+          "translation": "Ini apa?"
+        },
+        {
+          "japanese": "駅はどこですか。",
+          "furigana": "えきはどこですか。",
+          "romaji": "Eki wa doko desu ka.",
+          "translation": "Stasiun ada di mana?"
+        },
+        {
+          "japanese": "だれと行きますか。",
+          "furigana": "だれといきますか。",
+          "romaji": "Dare to ikimasu ka.",
+          "translation": "Pergi bersama siapa?"
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "どこ駅ですか。",
+          "correct": "駅はどこですか。 atau どこの駅ですか。",
+          "explanation": "Pilih pola pertanyaan yang sesuai: bertanya lokasi atau jenis stasiun."
+        },
+        {
+          "incorrect": "Melupakan か pada pertanyaan sopan.",
+          "correct": "Tambahkan か pada akhir kalimat.",
+          "explanation": "Intonasi naik saja tidak menggantikan pola dasar sopan."
+        }
+      ]
+    },
+    {
+      "id": "masu-forms",
+      "title": "Bentuk ます: waktu dan kesopanan",
+      "level": "N5",
+      "category": "kata kerja",
+      "explanation": "Bentuk ます adalah bentuk sopan kata kerja. Bentuk ます dapat menyatakan kebiasaan atau masa depan menurut konteks; bentuk lampau dan negatif dibuat dari pangkal yang sama.",
+      "patterns": "Vます / Vません / Vました / Vませんでした。",
+      "examples": [
+        {
+          "japanese": "毎日日本語を勉強します。",
+          "furigana": "まいにちにほんごをべんきょうします。",
+          "romaji": "Mainichi nihongo o benkyou shimasu.",
+          "translation": "Saya belajar bahasa Jepang setiap hari."
+        },
+        {
+          "japanese": "明日学校へ行きます。",
+          "furigana": "あしたがっこうへいきます。",
+          "romaji": "Ashita gakkou e ikimasu.",
+          "translation": "Besok saya pergi ke sekolah."
+        },
+        {
+          "japanese": "昨日テレビを見ませんでした。",
+          "furigana": "きのうてれびをみませんでした。",
+          "romaji": "Kinou terebi o mimasen deshita.",
+          "translation": "Kemarin saya tidak menonton televisi."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "Menganggap ます hanya berarti sedang melakukan sekarang.",
+          "correct": "Tentukan waktu dari keterangan dan konteks.",
+          "explanation": "ます sendiri tidak membedakan kebiasaan dan masa depan."
+        },
+        {
+          "incorrect": "明日行きました。",
+          "correct": "明日行きます。",
+          "explanation": "Gunakan bentuk nonlampau untuk rencana masa depan."
+        }
+      ]
+    },
+    {
+      "id": "te-form",
+      "title": "Bentuk て kata kerja",
+      "level": "N5",
+      "category": "kata kerja",
+      "explanation": "Bentuk て dipakai untuk menyambung tindakan dan menjadi dasar beberapa pola. Akhiran berubah menurut kelompok kata kerja; beberapa bentuk tidak beraturan.",
+      "patterns": "う・つ・る → って; む・ぶ・ぬ → んで; く → いて (pengecualian: 行く → 行って); ぐ → いで; す → して; る (kelompok II) → て; する → して; 来る → 来て。",
+      "examples": [
+        {
+          "japanese": "朝ご飯を食べて、学校へ行きます。",
+          "furigana": "あさごはんをたべて、がっこうへいきます。",
+          "romaji": "Asa gohan o tabete, gakkou e ikimasu.",
+          "translation": "Saya sarapan lalu pergi ke sekolah."
+        },
+        {
+          "japanese": "本を読んで、寝ます。",
+          "furigana": "ほんをよんで、ねます。",
+          "romaji": "Hon o yonde, nemasu.",
+          "translation": "Saya membaca buku lalu tidur."
+        },
+        {
+          "japanese": "駅で切符を買って、電車に乗ります。",
+          "furigana": "えきできっぷをかって、でんしゃにのります。",
+          "romaji": "Eki de kippu o katte, densha ni norimasu.",
+          "translation": "Saya membeli tiket di stasiun lalu naik kereta."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "書く → 書いてる saat diminta bentuk て dasar.",
+          "correct": "書く → 書いて。",
+          "explanation": "Bentuk て untuk kata kerja berakhiran く adalah いて, dengan pengecualian 行く → 行って."
+        },
+        {
+          "incorrect": "食べる → 食べって。",
+          "correct": "食べる → 食べて。",
+          "explanation": "Kata kerja kelompok II mengganti る dengan て."
+        }
+      ]
+    },
+    {
+      "id": "te-kudasai",
+      "title": "Permintaan sopan dengan てください",
+      "level": "N5",
+      "category": "kata kerja",
+      "explanation": "Bentuk てください meminta lawan bicara melakukan sesuatu dengan sopan.",
+      "patterns": "Vてください。",
+      "examples": [
+        {
+          "japanese": "名前を書いてください。",
+          "furigana": "なまえをかいてください。",
+          "romaji": "Namae o kaite kudasai.",
+          "translation": "Tolong tulis nama."
+        },
+        {
+          "japanese": "ここで待ってください。",
+          "furigana": "ここでまってください。",
+          "romaji": "Koko de matte kudasai.",
+          "translation": "Tolong tunggu di sini."
+        },
+        {
+          "japanese": "ゆっくり話してください。",
+          "furigana": "ゆっくりはなしてください。",
+          "romaji": "Yukkuri hanashite kudasai.",
+          "translation": "Tolong berbicara perlahan."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "名前を書きてください。",
+          "correct": "名前を書いてください。",
+          "explanation": "Gunakan bentuk て, bukan bentuk ます yang ditempeli て."
+        },
+        {
+          "incorrect": "Menghilangkan ください dalam permintaan sopan.",
+          "correct": "Vてください。",
+          "explanation": "Tanpa ください, bentuk て biasanya menyambung atau meminta dengan konteks yang lebih akrab."
+        }
+      ]
+    },
+    {
+      "id": "permission-prohibition",
+      "title": "Izin dan larangan dengan bentuk て",
+      "level": "N5",
+      "category": "kata kerja",
+      "explanation": "てもいいです meminta atau menyatakan izin. てはいけません menyatakan larangan. Partikel は di sini dibaca wa.",
+      "patterns": "Vてもいいですか。 / Vてはいけません。",
+      "examples": [
+        {
+          "japanese": "ここで写真を撮ってもいいですか。",
+          "furigana": "ここでしゃしんをとってもいいですか。",
+          "romaji": "Koko de shashin o totte mo ii desu ka.",
+          "translation": "Bolehkah saya mengambil foto di sini?"
+        },
+        {
+          "japanese": "この席に座ってもいいです。",
+          "furigana": "このせきにすわってもいいです。",
+          "romaji": "Kono seki ni suwatte mo ii desu.",
+          "translation": "Boleh duduk di kursi ini."
+        },
+        {
+          "japanese": "ここでたばこを吸ってはいけません。",
+          "furigana": "ここでたばこをすってはいけません。",
+          "romaji": "Koko de tabako o sutte wa ikemasen.",
+          "translation": "Dilarang merokok di sini."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "写真を撮ってもいいです。 dipakai untuk bertanya izin.",
+          "correct": "写真を撮ってもいいですか。",
+          "explanation": "Tambahkan か untuk menjadikannya pertanyaan."
+        },
+        {
+          "incorrect": "吸わてはいけません。",
+          "correct": "吸ってはいけません。",
+          "explanation": "Bentuk larangan memakai bentuk て yang benar."
+        }
+      ]
+    },
+    {
+      "id": "te-iru",
+      "title": "Bentuk ています: kegiatan berlangsung atau keadaan",
+      "level": "N5",
+      "category": "kata kerja",
+      "explanation": "ています dapat menyatakan kegiatan yang sedang berlangsung. Dengan kata kerja tertentu, bentuk ini juga menyatakan keadaan hasil atau kebiasaan yang berlanjut.",
+      "patterns": "Vて + います。",
+      "examples": [
+        {
+          "japanese": "今、ご飯を食べています。",
+          "furigana": "いま、ごはんをたべています。",
+          "romaji": "Ima, gohan o tabete imasu.",
+          "translation": "Sekarang saya sedang makan."
+        },
+        {
+          "japanese": "妹は東京に住んでいます。",
+          "furigana": "いもうとはとうきょうにすんでいます。",
+          "romaji": "Imouto wa Toukyou ni sunde imasu.",
+          "translation": "Adik perempuan saya tinggal di Tokyo."
+        },
+        {
+          "japanese": "父は車を持っています。",
+          "furigana": "ちちはくるまをもっています。",
+          "romaji": "Chichi wa kuruma o motte imasu.",
+          "translation": "Ayah saya memiliki mobil."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "今食べます untuk menegaskan kegiatan yang sedang berlangsung.",
+          "correct": "今食べています。",
+          "explanation": "Untuk tindakan yang sedang berlangsung, gunakan bentuk ています."
+        },
+        {
+          "incorrect": "住んでいます selalu diterjemahkan “sedang tinggal sementara”.",
+          "correct": "東京に住んでいます berarti tinggal/berdomisili di Tokyo.",
+          "explanation": "Makna ています bergantung pada jenis kata kerja."
+        }
+      ]
+    },
+    {
+      "id": "nai-de-kudasai",
+      "title": "Larangan atau permintaan negatif",
+      "level": "N5",
+      "category": "kata kerja",
+      "explanation": "ないでください meminta lawan bicara untuk tidak melakukan sesuatu. Buat bentuk negatif biasa kata kerja, lalu tambahkan でください.",
+      "patterns": "Vないでください。",
+      "examples": [
+        {
+          "japanese": "ここで写真を撮らないでください。",
+          "furigana": "ここでしゃしんをとらないでください。",
+          "romaji": "Koko de shashin o toranaide kudasai.",
+          "translation": "Tolong jangan mengambil foto di sini."
+        },
+        {
+          "japanese": "ドアを開けないでください。",
+          "furigana": "どあをあけないでください。",
+          "romaji": "Doa o akenaide kudasai.",
+          "translation": "Tolong jangan membuka pintu."
+        },
+        {
+          "japanese": "心配しないでください。",
+          "furigana": "しんぱいしないでください。",
+          "romaji": "Shinpai shinaide kudasai.",
+          "translation": "Tolong jangan khawatir."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "撮りないでください。",
+          "correct": "撮らないでください。",
+          "explanation": "Kata kerja kelompok I mengubah bunyi akhir ke baris a sebelum ない."
+        },
+        {
+          "incorrect": "食べなくてください untuk permintaan “jangan makan”.",
+          "correct": "食べないでください。",
+          "explanation": "Pola larangan sopan adalah bentuk ない + でください."
+        }
+      ]
+    },
+    {
+      "id": "i-adjectives",
+      "title": "Kata sifat い",
+      "level": "N5",
+      "category": "kata sifat",
+      "explanation": "Kata sifat い dapat langsung menerangkan nomina. Untuk bentuk negatif, ubah い terakhir menjadi くない; untuk lampau, menjadi かった. いい berubah menjadi よくない dan よかった.",
+      "patterns": "い-adj + N。 / い-adj → くない / かった。",
+      "examples": [
+        {
+          "japanese": "この店は安いです。",
+          "furigana": "このみせはやすいです。",
+          "romaji": "Kono mise wa yasui desu.",
+          "translation": "Toko ini murah."
+        },
+        {
+          "japanese": "昨日は寒くなかったです。",
+          "furigana": "きのうはさむくなかったです。",
+          "romaji": "Kinou wa samukunakatta desu.",
+          "translation": "Kemarin tidak dingin."
+        },
+        {
+          "japanese": "富士山は高い山です。",
+          "furigana": "ふじさんはたかいやまです。",
+          "romaji": "Fujisan wa takai yama desu.",
+          "translation": "Gunung Fuji adalah gunung yang tinggi."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "安いな店です。",
+          "correct": "安い店です。",
+          "explanation": "Kata sifat い langsung mendahului nomina tanpa な."
+        },
+        {
+          "incorrect": "いい → いくない。",
+          "correct": "いい → よくない。",
+          "explanation": "いい adalah bentuk khusus dalam perubahan negatif dan lampau."
+        }
+      ]
+    },
+    {
+      "id": "na-adjectives",
+      "title": "Kata sifat な",
+      "level": "N5",
+      "category": "kata sifat",
+      "explanation": "Kata sifat な memerlukan な sebelum nomina. Di akhir kalimat, kata sifat ini diikuti です; bentuk negatif sopan memakai じゃありません.",
+      "patterns": "な-adj + な + N。 / N は な-adj です。",
+      "examples": [
+        {
+          "japanese": "静かな町です。",
+          "furigana": "しずかなまちです。",
+          "romaji": "Shizuka na machi desu.",
+          "translation": "Kota yang tenang."
+        },
+        {
+          "japanese": "この町は便利です。",
+          "furigana": "このまちはべんりです。",
+          "romaji": "Kono machi wa benri desu.",
+          "translation": "Kota ini praktis/nyaman."
+        },
+        {
+          "japanese": "私の部屋はきれいじゃありません。",
+          "furigana": "わたしのへやはきれいじゃありません。",
+          "romaji": "Watashi no heya wa kirei ja arimasen.",
+          "translation": "Kamar saya tidak bersih."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "静か町です。",
+          "correct": "静かな町です。",
+          "explanation": "Tambahkan な sebelum nomina."
+        },
+        {
+          "incorrect": "この町は便利なです。",
+          "correct": "この町は便利です。",
+          "explanation": "な tidak dipakai sebelum です di akhir kalimat."
+        }
+      ]
+    },
+    {
+      "id": "adjective-comparison",
+      "title": "Perbandingan dengan より dan ほうが",
+      "level": "N5",
+      "category": "kata sifat",
+      "explanation": "Untuk membandingkan dua hal, hal yang lebih memiliki sifat ditandai は atau が; hal pembanding ditandai より. いちばん menyatakan yang paling dalam suatu kelompok.",
+      "patterns": "A は B より sifat。 / A より B のほうが sifat。 / Kelompok で N がいちばん sifat。",
+      "examples": [
+        {
+          "japanese": "電車はバスより速いです。",
+          "furigana": "でんしゃはばすよりはやいです。",
+          "romaji": "Densha wa basu yori hayai desu.",
+          "translation": "Kereta lebih cepat daripada bus."
+        },
+        {
+          "japanese": "バスより電車のほうが速いです。",
+          "furigana": "ばすよりでんしゃのほうがはやいです。",
+          "romaji": "Basu yori densha no hou ga hayai desu.",
+          "translation": "Dibanding bus, kereta lebih cepat."
+        },
+        {
+          "japanese": "スポーツの中でサッカーがいちばん好きです。",
+          "furigana": "すぽーつのなかでさっかーがいちばんすきです。",
+          "romaji": "Supootsu no naka de sakkaa ga ichiban suki desu.",
+          "translation": "Di antara olahraga, saya paling suka sepak bola."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "AはBよりのほうが…",
+          "correct": "AはBより… atau BよりAのほうが…",
+          "explanation": "Jangan mencampur dua susunan perbandingan."
+        },
+        {
+          "incorrect": "Pakai いちばん untuk membandingkan hanya dua benda tanpa konteks.",
+          "correct": "Gunakan より／ほうが untuk perbandingan langsung.",
+          "explanation": "いちばん biasanya memilih yang paling dari suatu kelompok."
+        }
+      ]
+    },
+    {
+      "id": "counters",
+      "title": "Kata bantu bilangan dasar",
+      "level": "N5",
+      "category": "kata bantu bilangan",
+      "explanation": "Bahasa Jepang memakai kata bantu bilangan setelah angka. つ dapat menghitung benda umum; orang memakai 人 dengan bacaan khusus untuk satu dan dua orang.",
+      "patterns": "Angka + つ。 / Angka + 人。 / Angka + 本 (benda panjang)。",
+      "examples": [
+        {
+          "japanese": "りんごを三つ買いました。",
+          "furigana": "りんごをみっつかいました。",
+          "romaji": "Ringo o mittsu kaimashita.",
+          "translation": "Saya membeli tiga apel."
+        },
+        {
+          "japanese": "教室に学生が二人います。",
+          "furigana": "きょうしつにがくせいがふたりいます。",
+          "romaji": "Kyoushitsu ni gakusei ga futari imasu.",
+          "translation": "Ada dua pelajar di kelas."
+        },
+        {
+          "japanese": "水を一本ください。",
+          "furigana": "みずをいっぽんください。",
+          "romaji": "Mizu o ippon kudasai.",
+          "translation": "Tolong satu botol air."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "一人を いちにん dibaca ichinin dalam hitungan orang biasa.",
+          "correct": "一人 ひとり; 二人 ふたり.",
+          "explanation": "Satu dan dua orang memakai bacaan khusus."
+        },
+        {
+          "incorrect": "一本 dibaca ichihon.",
+          "correct": "一本 dibaca いっぽん (ippon).",
+          "explanation": "Bunyi kata bantu bilangan 本 berubah mengikuti angka."
+        }
+      ]
+    },
+    {
+      "id": "desire-tai",
+      "title": "Keinginan melakukan sesuatu dengan たい",
+      "level": "N5",
+      "category": "kata kerja",
+      "explanation": "Tambahkan たい pada pangkal bentuk ます untuk menyatakan keinginan pembicara. たい berubah seperti kata sifat い.",
+      "patterns": "Pangkal Vます + たいです。 / + たくないです。",
+      "examples": [
+        {
+          "japanese": "日本へ行きたいです。",
+          "furigana": "にほんへいきたいです。",
+          "romaji": "Nihon e ikitai desu.",
+          "translation": "Saya ingin pergi ke Jepang."
+        },
+        {
+          "japanese": "ラーメンを食べたいです。",
+          "furigana": "らーめんをたべたいです。",
+          "romaji": "Raamen o tabetai desu.",
+          "translation": "Saya ingin makan ramen."
+        },
+        {
+          "japanese": "今日は出かけたくないです。",
+          "furigana": "きょうはでかけたくないです。",
+          "romaji": "Kyou wa dekaketakunai desu.",
+          "translation": "Hari ini saya tidak ingin pergi keluar."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "行きますたいです。",
+          "correct": "行きたいです。",
+          "explanation": "Buang ます lalu tambahkan たい."
+        },
+        {
+          "incorrect": "たいいいです untuk bentuk positif.",
+          "correct": "食べたいです。",
+          "explanation": "たい sudah menjadi akhiran keinginan; tidak perlu menambah いい."
+        }
+      ]
+    },
+    {
+      "id": "purpose-ni-iku",
+      "title": "Tujuan dengan bentuk kamus + に行く",
+      "level": "N5",
+      "category": "kata kerja",
+      "explanation": "Bentuk kamus atau pangkal ます dapat diikuti に行く／来る untuk menyatakan tujuan pergi atau datang melakukan kegiatan.",
+      "patterns": "V bentuk kamus + に行く。 / Pangkal Vます + に来る。",
+      "examples": [
+        {
+          "japanese": "映画を見に行きます。",
+          "furigana": "えいがをみにいきます。",
+          "romaji": "Eiga o mi ni ikimasu.",
+          "translation": "Saya pergi untuk menonton film."
+        },
+        {
+          "japanese": "友達に会いに行きます。",
+          "furigana": "ともだちにあいにいきます。",
+          "romaji": "Tomodachi ni ai ni ikimasu.",
+          "translation": "Saya pergi untuk bertemu teman."
+        },
+        {
+          "japanese": "日本語を勉強しに来ました。",
+          "furigana": "にほんごをべんきょうしにきました。",
+          "romaji": "Nihongo o benkyou shi ni kimashita.",
+          "translation": "Saya datang untuk belajar bahasa Jepang."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "映画を見ますに行きます。",
+          "correct": "映画を見に行きます。",
+          "explanation": "Gunakan bentuk kamus atau pangkal ます tanpa ます sebelum に行く."
+        },
+        {
+          "incorrect": "東京に映画を見ます。",
+          "correct": "東京へ映画を見に行きます。",
+          "explanation": "Pisahkan tujuan tempat dan tujuan kegiatan."
+        }
+      ]
+    },
+    {
+      "id": "invitation",
+      "title": "Ajakan dengan ませんか dan ましょう",
+      "level": "N5",
+      "category": "kata kerja",
+      "explanation": "ませんか mengajak dengan nada terbuka dan sopan. ましょう mengusulkan atau menyepakati tindakan bersama.",
+      "patterns": "Vませんか。 / Vましょう。",
+      "examples": [
+        {
+          "japanese": "一緒に昼ご飯を食べませんか。",
+          "furigana": "いっしょにひるごはんをたべませんか。",
+          "romaji": "Issho ni hiru gohan o tabemasen ka.",
+          "translation": "Maukah makan siang bersama?"
+        },
+        {
+          "japanese": "週末、映画を見ませんか。",
+          "furigana": "しゅうまつ、えいがをみませんか。",
+          "romaji": "Shuumatsu, eiga o mimasen ka.",
+          "translation": "Maukah menonton film akhir pekan ini?"
+        },
+        {
+          "japanese": "駅で会いましょう。",
+          "furigana": "えきであいましょう。",
+          "romaji": "Eki de aimashou.",
+          "translation": "Mari bertemu di stasiun."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "行きますか dipakai sebagai ajakan yang jelas.",
+          "correct": "一緒に行きませんか。",
+          "explanation": "行きますか biasanya menanyakan fakta/rencana; ませんか lebih jelas sebagai ajakan."
+        },
+        {
+          "incorrect": "ましょう dipakai untuk memaksa lawan bicara.",
+          "correct": "Gunakan ajakan sesuai konteks dan beri ruang untuk menolak.",
+          "explanation": "Bentuk tata bahasa sopan tidak otomatis menghilangkan tekanan sosial."
+        }
+      ]
+    },
+    {
+      "id": "reason-kara",
+      "title": "Alasan dengan から",
+      "level": "N5",
+      "category": "kalimat gabungan",
+      "explanation": "から yang mengikuti klausa menyatakan alasan atau sebab. Dalam percakapan, alasan dapat diletakkan sebelum atau sesudah kesimpulan.",
+      "patterns": "Klausa alasan から, kesimpulan。 / Kesimpulan。 Alasan から。",
+      "examples": [
+        {
+          "japanese": "雨ですから、うちにいます。",
+          "furigana": "あめですから、うちにいます。",
+          "romaji": "Ame desu kara, uchi ni imasu.",
+          "translation": "Karena hujan, saya berada di rumah."
+        },
+        {
+          "japanese": "忙しいですから、今日は行きません。",
+          "furigana": "いそがしいですから、きょうはいきません。",
+          "romaji": "Isogashii desu kara, kyou wa ikimasen.",
+          "translation": "Karena sibuk, hari ini saya tidak pergi."
+        },
+        {
+          "japanese": "時間がありませんから、急ぎます。",
+          "furigana": "じかんがありませんから、いそぎます。",
+          "romaji": "Jikan ga arimasen kara, isogimasu.",
+          "translation": "Karena tidak ada waktu, saya akan bergegas."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "incorrect": "雨から、うちにいます untuk “karena hujan”.",
+          "correct": "雨ですから、うちにいます。",
+          "explanation": "Dalam pola dasar sopan, から mengikuti klausa lengkap."
+        },
+        {
+          "incorrect": "Menggunakan から hanya sebagai penanda “dari”.",
+          "correct": "Perhatikan konteks: setelah klausa, から berarti “karena”.",
+          "explanation": "Sesudah nomina/tempat, から dapat berarti “dari”; sesudah alasan, artinya “karena”."
+        }
+      ]
+    }
+  ]
+}

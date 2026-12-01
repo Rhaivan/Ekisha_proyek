@@ -1,0 +1,972 @@
+{
+  "schemaVersion": "1.0",
+  "dataset": "kuis",
+  "language": "id",
+  "level": "N5",
+  "sourceNotes": [
+    "Terdiri dari 20 set kuis dengan tiga soal pilihan ganda per set. answer adalah indeks jawaban benar, dimulai dari nol.",
+    "Setiap soal memuat penjelasan jawaban, tingkat kesulitan, dan bobot XP."
+  ],
+  "sets": [
+    {
+      "id": "hira-dasar",
+      "title": "Hiragana dasar",
+      "category": "kana",
+      "level": "N5",
+      "description": "Latihan singkat hiragana dasar.",
+      "questions": [
+        {
+          "id": "h1",
+          "prompt": "Huruf mana berbunyi ka?",
+          "options": [
+            "き",
+            "か",
+            "く"
+          ],
+          "answer": 1,
+          "explanation": "か dibaca ka.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "h2",
+          "prompt": "Apa bunyi ぬ?",
+          "options": [
+            "nu",
+            "ne",
+            "no"
+          ],
+          "answer": 0,
+          "explanation": "ぬ dibaca nu.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "h3",
+          "prompt": "Pilih hiragana untuk shi.",
+          "options": [
+            "し",
+            "ち",
+            "つ"
+          ],
+          "answer": 0,
+          "explanation": "し dibaca shi.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "hira-khusus",
+      "title": "Dakuten dan yōon",
+      "category": "kana",
+      "level": "N5",
+      "description": "Latihan singkat dakuten dan yōon.",
+      "questions": [
+        {
+          "id": "h4",
+          "prompt": "が dibaca…",
+          "options": [
+            "ka",
+            "ga",
+            "ha"
+          ],
+          "answer": 1,
+          "explanation": "Dakuten mengubah か menjadi が.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "h5",
+          "prompt": "きゃ dibaca…",
+          "options": [
+            "kya",
+            "kiya",
+            "kyu"
+          ],
+          "answer": 0,
+          "explanation": "き + ゃ kecil membentuk satu mora kya.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "h6",
+          "prompt": "ぱ dibaca…",
+          "options": [
+            "ba",
+            "pa",
+            "ha"
+          ],
+          "answer": 1,
+          "explanation": "Handakuten mengubah は menjadi ぱ.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "kata-dasar",
+      "title": "Katakana dasar",
+      "category": "kana",
+      "level": "N5",
+      "description": "Latihan singkat katakana dasar.",
+      "questions": [
+        {
+          "id": "k1",
+          "prompt": "ア berbunyi…",
+          "options": [
+            "a",
+            "i",
+            "u"
+          ],
+          "answer": 0,
+          "explanation": "ア adalah katakana untuk a.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "k2",
+          "prompt": "コーヒー berarti…",
+          "options": [
+            "teh",
+            "kopi",
+            "susu"
+          ],
+          "answer": 1,
+          "explanation": "コーヒー berarti kopi.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "k3",
+          "prompt": "ッ dalam チケット menandai…",
+          "options": [
+            "vokal panjang",
+            "konsonan rangkap",
+            "bentuk jamak"
+          ],
+          "answer": 1,
+          "explanation": "ッ adalah sokuon; チケット dibaca chiketto.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "kata-serapan",
+      "title": "Kata serapan",
+      "category": "kosakata",
+      "level": "N5",
+      "description": "Latihan singkat kata serapan.",
+      "questions": [
+        {
+          "id": "l1",
+          "prompt": "バス berarti…",
+          "options": [
+            "kereta",
+            "bus",
+            "kapal"
+          ],
+          "answer": 1,
+          "explanation": "バス berarti bus.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "l2",
+          "prompt": "パン berarti…",
+          "options": [
+            "roti",
+            "nasi",
+            "ikan"
+          ],
+          "answer": 0,
+          "explanation": "パン berarti roti.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "l3",
+          "prompt": "タクシー berarti…",
+          "options": [
+            "taksi",
+            "sepeda",
+            "pesawat"
+          ],
+          "answer": 0,
+          "explanation": "タクシー berarti taksi.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "kanji-angka",
+      "title": "Kanji angka",
+      "category": "kanji",
+      "level": "N5",
+      "description": "Latihan singkat kanji angka.",
+      "questions": [
+        {
+          "id": "a1",
+          "prompt": "七 berarti…",
+          "options": [
+            "enam",
+            "tujuh",
+            "delapan"
+          ],
+          "answer": 1,
+          "explanation": "七 dapat dibaca なな, tujuh.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "a2",
+          "prompt": "三百 berarti…",
+          "options": [
+            "tiga puluh",
+            "tiga ratus",
+            "tiga ribu"
+          ],
+          "answer": 1,
+          "explanation": "三百 dibaca sanbyaku, tiga ratus.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "a3",
+          "prompt": "Kanji untuk seribu adalah…",
+          "options": [
+            "百",
+            "千",
+            "万"
+          ],
+          "answer": 1,
+          "explanation": "千 dibaca sen, seribu.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "kanji-waktu",
+      "title": "Kanji waktu dan hari",
+      "category": "kanji",
+      "level": "N5",
+      "description": "Latihan singkat kanji waktu dan hari.",
+      "questions": [
+        {
+          "id": "w1",
+          "prompt": "日曜日 adalah…",
+          "options": [
+            "Senin",
+            "Minggu",
+            "Sabtu"
+          ],
+          "answer": 1,
+          "explanation": "日曜日 berarti hari Minggu.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "w2",
+          "prompt": "今 berarti…",
+          "options": [
+            "sekarang",
+            "besok",
+            "kemarin"
+          ],
+          "answer": 0,
+          "explanation": "今 dibaca ima, sekarang.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "w3",
+          "prompt": "時間 berkaitan dengan…",
+          "options": [
+            "waktu",
+            "uang",
+            "cuaca"
+          ],
+          "answer": 0,
+          "explanation": "時間 berarti waktu atau durasi.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "kosakata-waktu",
+      "title": "Kosakata waktu",
+      "category": "kosakata",
+      "level": "N5",
+      "description": "Latihan singkat kosakata waktu.",
+      "questions": [
+        {
+          "id": "t1",
+          "prompt": "明日 berarti…",
+          "options": [
+            "hari ini",
+            "besok",
+            "kemarin"
+          ],
+          "answer": 1,
+          "explanation": "明日 dibaca ashita, besok.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "t2",
+          "prompt": "毎日 berarti…",
+          "options": [
+            "setiap hari",
+            "setiap minggu",
+            "setiap bulan"
+          ],
+          "answer": 0,
+          "explanation": "毎日 berarti setiap hari.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "t3",
+          "prompt": "七時 berarti…",
+          "options": [
+            "pukul tujuh",
+            "tujuh menit",
+            "tanggal tujuh"
+          ],
+          "answer": 0,
+          "explanation": "七時 lazim dibaca shichiji, pukul tujuh.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "kosakata-keluarga",
+      "title": "Keluarga",
+      "category": "kosakata",
+      "level": "N5",
+      "description": "Latihan singkat keluarga.",
+      "questions": [
+        {
+          "id": "f1",
+          "prompt": "お母さん berarti…",
+          "options": [
+            "ibu",
+            "kakak perempuan",
+            "nenek"
+          ],
+          "answer": 0,
+          "explanation": "お母さん adalah sebutan sopan untuk ibu.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "f2",
+          "prompt": "弟 berarti…",
+          "options": [
+            "adik laki-laki",
+            "kakak laki-laki",
+            "ayah"
+          ],
+          "answer": 0,
+          "explanation": "弟 dibaca otouto, adik laki-laki.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "f3",
+          "prompt": "兄 berarti…",
+          "options": [
+            "kakak laki-laki",
+            "adik laki-laki",
+            "paman"
+          ],
+          "answer": 0,
+          "explanation": "兄 (ani) berarti kakak laki-laki sendiri.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "kosakata-makanan",
+      "title": "Makanan",
+      "category": "kosakata",
+      "level": "N5",
+      "description": "Latihan singkat makanan.",
+      "questions": [
+        {
+          "id": "m1",
+          "prompt": "魚 berarti…",
+          "options": [
+            "daging",
+            "ikan",
+            "sayur"
+          ],
+          "answer": 1,
+          "explanation": "魚 dibaca sakana, ikan.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "m2",
+          "prompt": "水をください berarti…",
+          "options": [
+            "Tolong air.",
+            "Tolong nasi.",
+            "Tolong teh."
+          ],
+          "answer": 0,
+          "explanation": "水をください berarti “Tolong air”.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "m3",
+          "prompt": "朝ご飯 adalah…",
+          "options": [
+            "sarapan",
+            "makan siang",
+            "makan malam"
+          ],
+          "answer": 0,
+          "explanation": "朝ご飯 berarti sarapan.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "kosakata-transportasi",
+      "title": "Transportasi",
+      "category": "kosakata",
+      "level": "N5",
+      "description": "Latihan singkat transportasi.",
+      "questions": [
+        {
+          "id": "tr1",
+          "prompt": "電車 berarti…",
+          "options": [
+            "kereta listrik",
+            "pesawat",
+            "sepeda"
+          ],
+          "answer": 0,
+          "explanation": "電車 dibaca densha, kereta listrik.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "tr2",
+          "prompt": "駅 berarti…",
+          "options": [
+            "bandara",
+            "stasiun",
+            "pelabuhan"
+          ],
+          "answer": 1,
+          "explanation": "駅 dibaca eki, stasiun.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "tr3",
+          "prompt": "バスに乗ります berarti…",
+          "options": [
+            "naik bus",
+            "turun dari bus",
+            "membeli bus"
+          ],
+          "answer": 0,
+          "explanation": "乗る berarti naik kendaraan.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "kosakata-tempat",
+      "title": "Tempat umum",
+      "category": "kosakata",
+      "level": "N5",
+      "description": "Latihan singkat tempat umum.",
+      "questions": [
+        {
+          "id": "p1",
+          "prompt": "図書館 berarti…",
+          "options": [
+            "perpustakaan",
+            "rumah sakit",
+            "kantor pos"
+          ],
+          "answer": 0,
+          "explanation": "図書館 berarti perpustakaan.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "p2",
+          "prompt": "病院 berarti…",
+          "options": [
+            "sekolah",
+            "rumah sakit",
+            "bank"
+          ],
+          "answer": 1,
+          "explanation": "病院 berarti rumah sakit.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "p3",
+          "prompt": "駅はどこですか berarti…",
+          "options": [
+            "Stasiun ada di mana?",
+            "Kereta yang mana?",
+            "Kapan kereta datang?"
+          ],
+          "answer": 0,
+          "explanation": "どこ menanyakan lokasi.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "partikel-wa-ga",
+      "title": "Partikel は dan が",
+      "category": "tata-bahasa",
+      "level": "N5",
+      "description": "Latihan singkat partikel は dan が.",
+      "questions": [
+        {
+          "id": "pg1",
+          "prompt": "Dalam 私は, は dibaca…",
+          "options": [
+            "ha",
+            "wa",
+            "ba"
+          ],
+          "answer": 1,
+          "explanation": "Partikel topik は dibaca wa.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "pg2",
+          "prompt": "Lengkapi 猫___います。",
+          "options": [
+            "を",
+            "が",
+            "で"
+          ],
+          "answer": 1,
+          "explanation": "が menandai subjek; います untuk makhluk hidup.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "pg3",
+          "prompt": "Pola umum untuk “suka bahasa Jepang” adalah…",
+          "options": [
+            "日本語を好きです",
+            "日本語が好きです",
+            "日本語で好きです"
+          ],
+          "answer": 1,
+          "explanation": "Hal yang disukai biasanya ditandai が.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "partikel-wo-ni",
+      "title": "Partikel を dan に",
+      "category": "tata-bahasa",
+      "level": "N5",
+      "description": "Latihan singkat partikel を dan に.",
+      "questions": [
+        {
+          "id": "pn1",
+          "prompt": "Lengkapi 水___飲みます。",
+          "options": [
+            "を",
+            "に",
+            "へ"
+          ],
+          "answer": 0,
+          "explanation": "を menandai objek yang diminum.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "pn2",
+          "prompt": "Lengkapi 七時___起きます。",
+          "options": [
+            "で",
+            "に",
+            "を"
+          ],
+          "answer": 1,
+          "explanation": "Waktu spesifik biasanya memakai に.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "pn3",
+          "prompt": "“Pergi ke sekolah” adalah…",
+          "options": [
+            "学校を行きます",
+            "学校に行きます",
+            "学校で行きます"
+          ],
+          "answer": 1,
+          "explanation": "に menandai tujuan gerak; へ juga dapat dipakai.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "partikel-de-e",
+      "title": "Partikel で dan へ",
+      "category": "tata-bahasa",
+      "level": "N5",
+      "description": "Latihan singkat partikel で dan へ.",
+      "questions": [
+        {
+          "id": "pe1",
+          "prompt": "Lengkapi 図書館___勉強します。",
+          "options": [
+            "に",
+            "で",
+            "を"
+          ],
+          "answer": 1,
+          "explanation": "で menandai lokasi berlangsungnya kegiatan.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "pe2",
+          "prompt": "Partikel arah へ dibaca…",
+          "options": [
+            "he",
+            "e",
+            "we"
+          ],
+          "answer": 1,
+          "explanation": "へ dibaca e sebagai partikel arah.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "pe3",
+          "prompt": "“Dengan kereta” adalah…",
+          "options": [
+            "電車に",
+            "電車で",
+            "電車を"
+          ],
+          "answer": 1,
+          "explanation": "で dapat menandai sarana.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "partikel-no-to-mo",
+      "title": "Partikel の, と, も",
+      "category": "tata-bahasa",
+      "level": "N5",
+      "description": "Latihan singkat partikel の, と, も.",
+      "questions": [
+        {
+          "id": "nt1",
+          "prompt": "私___本 berarti buku saya.",
+          "options": [
+            "の",
+            "も",
+            "へ"
+          ],
+          "answer": 0,
+          "explanation": "の menghubungkan pemilik dan benda.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "nt2",
+          "prompt": "“Bersama teman” adalah…",
+          "options": [
+            "友達と",
+            "友達を",
+            "友達の"
+          ],
+          "answer": 0,
+          "explanation": "と dapat berarti bersama seseorang.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "nt3",
+          "prompt": "“Saya juga” adalah…",
+          "options": [
+            "私が",
+            "私も",
+            "私を"
+          ],
+          "answer": 1,
+          "explanation": "も menyatakan “juga”.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "kalimat-desu",
+      "title": "Kalimat dengan です",
+      "category": "tata-bahasa",
+      "level": "N5",
+      "description": "Latihan singkat kalimat dengan です.",
+      "questions": [
+        {
+          "id": "d1",
+          "prompt": "“Saya pelajar” adalah…",
+          "options": [
+            "私は学生です。",
+            "私は学生をです。",
+            "私は学生で。"
+          ],
+          "answer": 0,
+          "explanation": "Nomina + です membentuk pernyataan sopan.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "d2",
+          "prompt": "Bentuk lampau 学生です adalah…",
+          "options": [
+            "学生でした",
+            "学生ます",
+            "学生だでした"
+          ],
+          "answer": 0,
+          "explanation": "でした adalah bentuk lampau sopan.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "d3",
+          "prompt": "か untuk pertanyaan sopan ada…",
+          "options": [
+            "di awal",
+            "di tengah",
+            "di akhir kalimat"
+          ],
+          "answer": 2,
+          "explanation": "か umumnya berada di akhir pertanyaan.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "kata-kerja-masu",
+      "title": "Kata kerja bentuk ます",
+      "category": "tata-bahasa",
+      "level": "N5",
+      "description": "Latihan singkat kata kerja bentuk ます.",
+      "questions": [
+        {
+          "id": "v1",
+          "prompt": "明日行きます paling tepat berarti…",
+          "options": [
+            "Besok pergi/akan pergi.",
+            "Kemarin pergi.",
+            "Sedang pergi."
+          ],
+          "answer": 0,
+          "explanation": "ます bentuk nonlampau; keterangan waktu menentukan makna.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "v2",
+          "prompt": "Negatif sopan 食べます adalah…",
+          "options": [
+            "食べません",
+            "食べないます",
+            "食べませんでした"
+          ],
+          "answer": 0,
+          "explanation": "ません adalah negatif nonlampau.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "v3",
+          "prompt": "Lampau sopan 見ます adalah…",
+          "options": [
+            "見ません",
+            "見ました",
+            "見てます"
+          ],
+          "answer": 1,
+          "explanation": "ました menyatakan lampau sopan.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "bentuk-te",
+      "title": "Bentuk て",
+      "category": "tata-bahasa",
+      "level": "N5",
+      "description": "Latihan singkat bentuk て.",
+      "questions": [
+        {
+          "id": "te1",
+          "prompt": "食べる bentuk て adalah…",
+          "options": [
+            "食べて",
+            "食べって",
+            "食べいて"
+          ],
+          "answer": 0,
+          "explanation": "Kelompok II mengganti る dengan て.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "te2",
+          "prompt": "書く bentuk て adalah…",
+          "options": [
+            "書きて",
+            "書いて",
+            "書って"
+          ],
+          "answer": 1,
+          "explanation": "く umumnya berubah menjadi いて.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "te3",
+          "prompt": "Pengecualian bentuk て 行く adalah…",
+          "options": [
+            "行いて",
+            "行って",
+            "行んで"
+          ],
+          "answer": 1,
+          "explanation": "行く berubah menjadi 行って.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "kata-sifat",
+      "title": "Kata sifat い dan な",
+      "category": "tata-bahasa",
+      "level": "N5",
+      "description": "Latihan singkat kata sifat い dan な.",
+      "questions": [
+        {
+          "id": "ad1",
+          "prompt": "“Toko murah” adalah…",
+          "options": [
+            "安い店",
+            "安いな店",
+            "安くな店"
+          ],
+          "answer": 0,
+          "explanation": "Kata sifat い langsung menerangkan nomina.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "ad2",
+          "prompt": "静か___町 berarti kota tenang.",
+          "options": [
+            "の",
+            "な",
+            "い"
+          ],
+          "answer": 1,
+          "explanation": "Kata sifat な memakai な sebelum nomina.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "ad3",
+          "prompt": "Negatif dari 高いです adalah…",
+          "options": [
+            "高いくないです",
+            "高くないです",
+            "高いじゃありません"
+          ],
+          "answer": 1,
+          "explanation": "い akhir berubah menjadi くない.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    },
+    {
+      "id": "counter",
+      "title": "Kata bantu bilangan",
+      "category": "tata-bahasa",
+      "level": "N5",
+      "description": "Latihan singkat kata bantu bilangan.",
+      "questions": [
+        {
+          "id": "c1",
+          "prompt": "一人 dibaca…",
+          "options": [
+            "いちにん",
+            "ひとり",
+            "いちじん"
+          ],
+          "answer": 1,
+          "explanation": "一人 memakai bacaan khusus hitori.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "c2",
+          "prompt": "“Tiga apel” adalah…",
+          "options": [
+            "りんごを三つ",
+            "りんごが三人",
+            "りんごを三本"
+          ],
+          "answer": 0,
+          "explanation": "つ dapat menghitung benda umum.",
+          "difficulty": "mudah",
+          "xp": 5
+        },
+        {
+          "id": "c3",
+          "prompt": "本 digunakan untuk menghitung…",
+          "options": [
+            "benda panjang/silindris",
+            "makhluk hidup",
+            "hari dalam minggu"
+          ],
+          "answer": 0,
+          "explanation": "本 dipakai untuk benda panjang, misalnya botol.",
+          "difficulty": "mudah",
+          "xp": 5
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1013 @@
+{
+  "schemaVersion": "1.0",
+  "dataset": "hiragana",
+  "language": "id",
+  "sourceNotes": [
+    "Mnemonic adalah asosiasi orisinal untuk membantu mengingat bentuk/bunyi, bukan etimologi kana.",
+    "Romaji memakai Hepburn yang umum; bunyi partikel dan pemanjangan vokal mengikuti konteks."
+  ],
+  "groups": [
+    {
+      "id": "basic",
+      "title": "Hiragana dasar",
+      "description": "46 mora dasar dalam tabel gojuon.",
+      "items": [
+        {
+          "kana": "あ",
+          "romaji": "a",
+          "moraType": "basic",
+          "mnemonic": "Huruf A melengkung seperti mulut yang terbuka mengucapkan a.",
+          "note": ""
+        },
+        {
+          "kana": "い",
+          "romaji": "i",
+          "moraType": "basic",
+          "mnemonic": "Dua goresan berdiri seperti dua orang berseru i, iya.",
+          "note": ""
+        },
+        {
+          "kana": "う",
+          "romaji": "u",
+          "moraType": "basic",
+          "mnemonic": "Lengkungannya mengingatkan bibir membulat saat mengucapkan u.",
+          "note": ""
+        },
+        {
+          "kana": "え",
+          "romaji": "e",
+          "moraType": "basic",
+          "mnemonic": "Ekor kecilnya menyapu ke kanan sambil berseru e.",
+          "note": ""
+        },
+        {
+          "kana": "お",
+          "romaji": "o",
+          "moraType": "basic",
+          "mnemonic": "Bentuknya seperti orang membungkuk sambil berkata o.",
+          "note": ""
+        },
+        {
+          "kana": "か",
+          "romaji": "ka",
+          "moraType": "basic",
+          "mnemonic": "Garis silang tegas seperti tanda tambah: ka.",
+          "note": ""
+        },
+        {
+          "kana": "き",
+          "romaji": "ki",
+          "moraType": "basic",
+          "mnemonic": "Garis-garis mendatar seperti cabang-cabang pohon ki.",
+          "note": ""
+        },
+        {
+          "kana": "く",
+          "romaji": "ku",
+          "moraType": "basic",
+          "mnemonic": "Sudut tunggalnya seperti paruh burung kukuk.",
+          "note": ""
+        },
+        {
+          "kana": "け",
+          "romaji": "ke",
+          "moraType": "basic",
+          "mnemonic": "Dua batangnya seperti tiang gerbang kuil.",
+          "note": ""
+        },
+        {
+          "kana": "こ",
+          "romaji": "ko",
+          "moraType": "basic",
+          "mnemonic": "Dua garis mendatar seperti dua rak yang kokoh.",
+          "note": ""
+        },
+        {
+          "kana": "さ",
+          "romaji": "sa",
+          "moraType": "basic",
+          "mnemonic": "Garis silang dan lengkungnya menjadi kait untuk sa-mon.",
+          "note": ""
+        },
+        {
+          "kana": "し",
+          "romaji": "shi",
+          "moraType": "basic",
+          "mnemonic": "Lengkung panjangnya seperti kail yang menarik ikan.",
+          "note": ""
+        },
+        {
+          "kana": "す",
+          "romaji": "su",
+          "moraType": "basic",
+          "mnemonic": "Ekor berputar seperti tali yang sedang disu (diikat).",
+          "note": ""
+        },
+        {
+          "kana": "せ",
+          "romaji": "se",
+          "moraType": "basic",
+          "mnemonic": "Garis silang seperti pagar yang menjaga se-kawanan.",
+          "note": ""
+        },
+        {
+          "kana": "そ",
+          "romaji": "so",
+          "moraType": "basic",
+          "mnemonic": "Satu sapuan zigzag seperti benang yang ditarik cepat.",
+          "note": ""
+        },
+        {
+          "kana": "た",
+          "romaji": "ta",
+          "moraType": "basic",
+          "mnemonic": "Garisnya seperti tanda tambah yang berseru ta-dah.",
+          "note": ""
+        },
+        {
+          "kana": "ち",
+          "romaji": "chi",
+          "moraType": "basic",
+          "mnemonic": "Mirip angka 5 yang diberi topi kecil: chi.",
+          "note": ""
+        },
+        {
+          "kana": "つ",
+          "romaji": "tsu",
+          "moraType": "basic",
+          "mnemonic": "Tiga cipratan air kecil berbunyi tsu-tsu-tsu.",
+          "note": ""
+        },
+        {
+          "kana": "て",
+          "romaji": "te",
+          "moraType": "basic",
+          "mnemonic": "Seperti tangan terbuka yang melambai: te.",
+          "note": ""
+        },
+        {
+          "kana": "と",
+          "romaji": "to",
+          "moraType": "basic",
+          "mnemonic": "Garis dan titik seperti tongkat dengan pegangan.",
+          "note": ""
+        },
+        {
+          "kana": "な",
+          "romaji": "na",
+          "moraType": "basic",
+          "mnemonic": "Lengkung dan silang membentuk simpul untuk na-ma.",
+          "note": ""
+        },
+        {
+          "kana": "に",
+          "romaji": "ni",
+          "moraType": "basic",
+          "mnemonic": "Dua garis bersebelahan seperti dua pilar kecil: ni.",
+          "note": ""
+        },
+        {
+          "kana": "ぬ",
+          "romaji": "nu",
+          "moraType": "basic",
+          "mnemonic": "Putaran kecil seperti simpul pada mi nu-dle.",
+          "note": ""
+        },
+        {
+          "kana": "ね",
+          "romaji": "ne",
+          "moraType": "basic",
+          "mnemonic": "Ekor berputar seperti kucing ne-ko.",
+          "note": ""
+        },
+        {
+          "kana": "の",
+          "romaji": "no",
+          "moraType": "basic",
+          "mnemonic": "Satu lengkung seperti tanda larangan: no.",
+          "note": ""
+        },
+        {
+          "kana": "は",
+          "romaji": "ha",
+          "moraType": "basic",
+          "mnemonic": "Garis dan dua kaki seperti orang tertawa ha-ha.",
+          "note": ""
+        },
+        {
+          "kana": "ひ",
+          "romaji": "hi",
+          "moraType": "basic",
+          "mnemonic": "Dua lengkung seperti senyum yang berkata hi-hi.",
+          "note": ""
+        },
+        {
+          "kana": "ふ",
+          "romaji": "fu",
+          "moraType": "basic",
+          "mnemonic": "Lengkung lembutnya seperti napas fu yang ditiupkan.",
+          "note": ""
+        },
+        {
+          "kana": "へ",
+          "romaji": "he",
+          "moraType": "basic",
+          "mnemonic": "Satu puncak seperti bukit kecil di tepi jalan.",
+          "note": ""
+        },
+        {
+          "kana": "ほ",
+          "romaji": "ho",
+          "moraType": "basic",
+          "mnemonic": "Seperti ha dengan garis tambahan: ho-ho lebih lengkap.",
+          "note": ""
+        },
+        {
+          "kana": "ま",
+          "romaji": "ma",
+          "moraType": "basic",
+          "mnemonic": "Lengkungnya seperti pita yang membentuk simpul ma.",
+          "note": ""
+        },
+        {
+          "kana": "み",
+          "romaji": "mi",
+          "moraType": "basic",
+          "mnemonic": "Tiga gelombang bertingkat seperti ombak di mi-na-to.",
+          "note": ""
+        },
+        {
+          "kana": "む",
+          "romaji": "mu",
+          "moraType": "basic",
+          "mnemonic": "Ekor melingkar seperti sapi berkata muu.",
+          "note": ""
+        },
+        {
+          "kana": "め",
+          "romaji": "me",
+          "moraType": "basic",
+          "mnemonic": "Putarannya seperti mata me (mata) yang berkedip.",
+          "note": ""
+        },
+        {
+          "kana": "も",
+          "romaji": "mo",
+          "moraType": "basic",
+          "mnemonic": "Tiga garis seperti pancing yang menangkap ikan mo.",
+          "note": ""
+        },
+        {
+          "kana": "や",
+          "romaji": "ya",
+          "moraType": "basic",
+          "mnemonic": "Garis bercabang seperti ketapel yang berkata ya.",
+          "note": ""
+        },
+        {
+          "kana": "ゆ",
+          "romaji": "yu",
+          "moraType": "basic",
+          "mnemonic": "Lengkung besar seperti ikan di yu (pemandian air panas).",
+          "note": ""
+        },
+        {
+          "kana": "よ",
+          "romaji": "yo",
+          "moraType": "basic",
+          "mnemonic": "Dua bentuk kotak seperti dua kotak yo-gurt.",
+          "note": ""
+        },
+        {
+          "kana": "ら",
+          "romaji": "ra",
+          "moraType": "basic",
+          "mnemonic": "Ekor melengkung seperti pita yang melayang.",
+          "note": ""
+        },
+        {
+          "kana": "り",
+          "romaji": "ri",
+          "moraType": "basic",
+          "mnemonic": "Dua batang turun seperti dua pilar ri-ngan.",
+          "note": ""
+        },
+        {
+          "kana": "る",
+          "romaji": "ru",
+          "moraType": "basic",
+          "mnemonic": "Ekor berputar seperti roda yang melaju ru.",
+          "note": ""
+        },
+        {
+          "kana": "れ",
+          "romaji": "re",
+          "moraType": "basic",
+          "mnemonic": "Garis dengan ekor seperti pita yang terurai.",
+          "note": ""
+        },
+        {
+          "kana": "ろ",
+          "romaji": "ro",
+          "moraType": "basic",
+          "mnemonic": "Bentuk terbuka seperti mulut berkata ro.",
+          "note": ""
+        },
+        {
+          "kana": "わ",
+          "romaji": "wa",
+          "moraType": "basic",
+          "mnemonic": "Lengkungnya seperti gelombang wa-ves.",
+          "note": ""
+        },
+        {
+          "kana": "を",
+          "romaji": "wo",
+          "moraType": "basic",
+          "mnemonic": "Bentuk berombak seperti tali yang dilempar ke air.",
+          "note": ""
+        },
+        {
+          "kana": "ん",
+          "romaji": "n",
+          "moraType": "basic",
+          "mnemonic": "Ekor tunggalnya seperti tanda tanya dengan bunyi n.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "dakuten",
+      "title": "Dakuten",
+      "description": "Tanda dakuten ゛ menyuarakan baris K, S, T, dan H.",
+      "items": [
+        {
+          "kana": "が",
+          "romaji": "ga",
+          "base": "か",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar ka menjadi ga.",
+          "note": ""
+        },
+        {
+          "kana": "ぎ",
+          "romaji": "gi",
+          "base": "き",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar ki menjadi gi.",
+          "note": ""
+        },
+        {
+          "kana": "ぐ",
+          "romaji": "gu",
+          "base": "く",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar ku menjadi gu.",
+          "note": ""
+        },
+        {
+          "kana": "げ",
+          "romaji": "ge",
+          "base": "け",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar ke menjadi ge.",
+          "note": ""
+        },
+        {
+          "kana": "ご",
+          "romaji": "go",
+          "base": "こ",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar ko menjadi go.",
+          "note": ""
+        },
+        {
+          "kana": "ざ",
+          "romaji": "za",
+          "base": "さ",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar sa menjadi za.",
+          "note": ""
+        },
+        {
+          "kana": "じ",
+          "romaji": "ji",
+          "base": "し",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar shi menjadi ji.",
+          "note": "ぢ/づ dan じ/ず umumnya berhomofon dalam bahasa Jepang modern; ぢ/づ tetap dipakai pada ejaan kata tertentu."
+        },
+        {
+          "kana": "ず",
+          "romaji": "zu",
+          "base": "す",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar su menjadi zu.",
+          "note": "ぢ/づ dan じ/ず umumnya berhomofon dalam bahasa Jepang modern; ぢ/づ tetap dipakai pada ejaan kata tertentu."
+        },
+        {
+          "kana": "ぜ",
+          "romaji": "ze",
+          "base": "せ",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar se menjadi ze.",
+          "note": ""
+        },
+        {
+          "kana": "ぞ",
+          "romaji": "zo",
+          "base": "そ",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar so menjadi zo.",
+          "note": ""
+        },
+        {
+          "kana": "だ",
+          "romaji": "da",
+          "base": "た",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar ta menjadi da.",
+          "note": ""
+        },
+        {
+          "kana": "ぢ",
+          "romaji": "ji",
+          "base": "ち",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar chi menjadi ji.",
+          "note": "ぢ/づ dan じ/ず umumnya berhomofon dalam bahasa Jepang modern; ぢ/づ tetap dipakai pada ejaan kata tertentu."
+        },
+        {
+          "kana": "づ",
+          "romaji": "zu",
+          "base": "つ",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar tsu menjadi zu.",
+          "note": "ぢ/づ dan じ/ず umumnya berhomofon dalam bahasa Jepang modern; ぢ/づ tetap dipakai pada ejaan kata tertentu."
+        },
+        {
+          "kana": "で",
+          "romaji": "de",
+          "base": "て",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar te menjadi de.",
+          "note": ""
+        },
+        {
+          "kana": "ど",
+          "romaji": "do",
+          "base": "と",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar to menjadi do.",
+          "note": ""
+        },
+        {
+          "kana": "ば",
+          "romaji": "ba",
+          "base": "は",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar ha menjadi ba.",
+          "note": ""
+        },
+        {
+          "kana": "び",
+          "romaji": "bi",
+          "base": "ひ",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar hi menjadi bi.",
+          "note": ""
+        },
+        {
+          "kana": "ぶ",
+          "romaji": "bu",
+          "base": "ふ",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar fu menjadi bu.",
+          "note": ""
+        },
+        {
+          "kana": "べ",
+          "romaji": "be",
+          "base": "へ",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar he menjadi be.",
+          "note": ""
+        },
+        {
+          "kana": "ぼ",
+          "romaji": "bo",
+          "base": "ほ",
+          "moraType": "voiced",
+          "mnemonic": "Dakuten (dua tanda kecil) mengubah bunyi dasar ho menjadi bo.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "handakuten",
+      "title": "Handakuten",
+      "description": "Tanda handakuten ゜ mengubah baris H menjadi bunyi P.",
+      "items": [
+        {
+          "kana": "ぱ",
+          "romaji": "pa",
+          "base": "ば",
+          "moraType": "semi-voiced",
+          "mnemonic": "Handakuten (lingkaran kecil) mengubah bunyi H menjadi P: ha menjadi pa.",
+          "note": ""
+        },
+        {
+          "kana": "ぴ",
+          "romaji": "pi",
+          "base": "び",
+          "moraType": "semi-voiced",
+          "mnemonic": "Handakuten (lingkaran kecil) mengubah bunyi H menjadi P: hi menjadi pi.",
+          "note": ""
+        },
+        {
+          "kana": "ぷ",
+          "romaji": "pu",
+          "base": "ぶ",
+          "moraType": "semi-voiced",
+          "mnemonic": "Handakuten (lingkaran kecil) mengubah bunyi H menjadi P: fu menjadi pu.",
+          "note": ""
+        },
+        {
+          "kana": "ぺ",
+          "romaji": "pe",
+          "base": "べ",
+          "moraType": "semi-voiced",
+          "mnemonic": "Handakuten (lingkaran kecil) mengubah bunyi H menjadi P: he menjadi pe.",
+          "note": ""
+        },
+        {
+          "kana": "ぽ",
+          "romaji": "po",
+          "base": "ぼ",
+          "moraType": "semi-voiced",
+          "mnemonic": "Handakuten (lingkaran kecil) mengubah bunyi H menjadi P: ho menjadi po.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "yoon",
+      "title": "Yoon",
+      "description": "Gabungan kana berakhiran i dengan ゃ, ゅ, atau ょ kecil; dibaca satu mora.",
+      "items": [
+        {
+          "kana": "きゃ",
+          "romaji": "kya",
+          "base": "き",
+          "smallKana": "ゃ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi ki dengan kana kecil ya; ucapkan rapat sebagai satu mora: kya.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "きゅ",
+          "romaji": "kyu",
+          "base": "き",
+          "smallKana": "ゅ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi ki dengan kana kecil yu; ucapkan rapat sebagai satu mora: kyu.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "きょ",
+          "romaji": "kyo",
+          "base": "き",
+          "smallKana": "ょ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi ki dengan kana kecil yo; ucapkan rapat sebagai satu mora: kyo.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "しゃ",
+          "romaji": "sha",
+          "base": "し",
+          "smallKana": "ゃ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi shi dengan kana kecil ya; ucapkan rapat sebagai satu mora: sha.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "しゅ",
+          "romaji": "shu",
+          "base": "し",
+          "smallKana": "ゅ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi shi dengan kana kecil yu; ucapkan rapat sebagai satu mora: shu.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "しょ",
+          "romaji": "sho",
+          "base": "し",
+          "smallKana": "ょ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi shi dengan kana kecil yo; ucapkan rapat sebagai satu mora: sho.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "ちゃ",
+          "romaji": "cha",
+          "base": "ち",
+          "smallKana": "ゃ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi chi dengan kana kecil ya; ucapkan rapat sebagai satu mora: cha.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "ちゅ",
+          "romaji": "chu",
+          "base": "ち",
+          "smallKana": "ゅ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi chi dengan kana kecil yu; ucapkan rapat sebagai satu mora: chu.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "ちょ",
+          "romaji": "cho",
+          "base": "ち",
+          "smallKana": "ょ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi chi dengan kana kecil yo; ucapkan rapat sebagai satu mora: cho.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "にゃ",
+          "romaji": "nya",
+          "base": "に",
+          "smallKana": "ゃ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi ni dengan kana kecil ya; ucapkan rapat sebagai satu mora: nya.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "にゅ",
+          "romaji": "nyu",
+          "base": "に",
+          "smallKana": "ゅ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi ni dengan kana kecil yu; ucapkan rapat sebagai satu mora: nyu.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "にょ",
+          "romaji": "nyo",
+          "base": "に",
+          "smallKana": "ょ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi ni dengan kana kecil yo; ucapkan rapat sebagai satu mora: nyo.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "ひゃ",
+          "romaji": "hya",
+          "base": "ひ",
+          "smallKana": "ゃ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi hi dengan kana kecil ya; ucapkan rapat sebagai satu mora: hya.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "ひゅ",
+          "romaji": "hyu",
+          "base": "ひ",
+          "smallKana": "ゅ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi hi dengan kana kecil yu; ucapkan rapat sebagai satu mora: hyu.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "ひょ",
+          "romaji": "hyo",
+          "base": "ひ",
+          "smallKana": "ょ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi hi dengan kana kecil yo; ucapkan rapat sebagai satu mora: hyo.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "みゃ",
+          "romaji": "mya",
+          "base": "み",
+          "smallKana": "ゃ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi mi dengan kana kecil ya; ucapkan rapat sebagai satu mora: mya.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "みゅ",
+          "romaji": "myu",
+          "base": "み",
+          "smallKana": "ゅ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi mi dengan kana kecil yu; ucapkan rapat sebagai satu mora: myu.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "みょ",
+          "romaji": "myo",
+          "base": "み",
+          "smallKana": "ょ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi mi dengan kana kecil yo; ucapkan rapat sebagai satu mora: myo.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "りゃ",
+          "romaji": "rya",
+          "base": "り",
+          "smallKana": "ゃ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi ri dengan kana kecil ya; ucapkan rapat sebagai satu mora: rya.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "りゅ",
+          "romaji": "ryu",
+          "base": "り",
+          "smallKana": "ゅ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi ri dengan kana kecil yu; ucapkan rapat sebagai satu mora: ryu.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "りょ",
+          "romaji": "ryo",
+          "base": "り",
+          "smallKana": "ょ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi ri dengan kana kecil yo; ucapkan rapat sebagai satu mora: ryo.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "ぎゃ",
+          "romaji": "gya",
+          "base": "ぎ",
+          "smallKana": "ゃ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi gi dengan kana kecil ya; ucapkan rapat sebagai satu mora: gya.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "ぎゅ",
+          "romaji": "gyu",
+          "base": "ぎ",
+          "smallKana": "ゅ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi gi dengan kana kecil yu; ucapkan rapat sebagai satu mora: gyu.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "ぎょ",
+          "romaji": "gyo",
+          "base": "ぎ",
+          "smallKana": "ょ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi gi dengan kana kecil yo; ucapkan rapat sebagai satu mora: gyo.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "じゃ",
+          "romaji": "ja",
+          "base": "じ",
+          "smallKana": "ゃ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi ji dengan kana kecil ya; ucapkan rapat sebagai satu mora: ja.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "じゅ",
+          "romaji": "ju",
+          "base": "じ",
+          "smallKana": "ゅ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi ji dengan kana kecil yu; ucapkan rapat sebagai satu mora: ju.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "じょ",
+          "romaji": "jo",
+          "base": "じ",
+          "smallKana": "ょ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi ji dengan kana kecil yo; ucapkan rapat sebagai satu mora: jo.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "びゃ",
+          "romaji": "bya",
+          "base": "び",
+          "smallKana": "ゃ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi bi dengan kana kecil ya; ucapkan rapat sebagai satu mora: bya.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "びゅ",
+          "romaji": "byu",
+          "base": "び",
+          "smallKana": "ゅ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi bi dengan kana kecil yu; ucapkan rapat sebagai satu mora: byu.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "びょ",
+          "romaji": "byo",
+          "base": "び",
+          "smallKana": "ょ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi bi dengan kana kecil yo; ucapkan rapat sebagai satu mora: byo.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "ぴゃ",
+          "romaji": "pya",
+          "base": "ぴ",
+          "smallKana": "ゃ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi pi dengan kana kecil ya; ucapkan rapat sebagai satu mora: pya.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "ぴゅ",
+          "romaji": "pyu",
+          "base": "ぴ",
+          "smallKana": "ゅ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi pi dengan kana kecil yu; ucapkan rapat sebagai satu mora: pyu.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        },
+        {
+          "kana": "ぴょ",
+          "romaji": "pyo",
+          "base": "ぴ",
+          "smallKana": "ょ",
+          "moraType": "contracted",
+          "mnemonic": "Gabungkan bunyi pi dengan kana kecil yo; ucapkan rapat sebagai satu mora: pyo.",
+          "note": "Kana ya/yu/yo ditulis kecil dan tidak menambah mora tersendiri."
+        }
+      ]
+    },
+    {
+      "id": "sokuon",
+      "title": "Sokuon",
+      "description": "っ kecil menandai jeda/geminasi konsonan berikutnya.",
+      "items": [
+        {
+          "kana": "っ",
+          "romaji": "small tsu",
+          "moraType": "geminate",
+          "mnemonic": "っ kecil seperti rem: tahan sekejap lalu gandakan konsonan berikut.",
+          "examples": [
+            {
+              "kana": "きって",
+              "romaji": "kitte",
+              "meaning": "perangko / surat",
+              "note": "っ menggandakan t."
+            },
+            {
+              "kana": "がっこう",
+              "romaji": "gakkou",
+              "meaning": "sekolah",
+              "note": "っ menggandakan k; vokal panjang ditulis ou."
+            },
+            {
+              "kana": "ざっし",
+              "romaji": "zasshi",
+              "meaning": "majalah",
+              "note": "っ menggandakan s."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "small-vowels",
+      "title": "Vokal kecil",
+      "description": "ぁぃぅぇぉ dipakai terbatas untuk bunyi atau serapan tertentu.",
+      "items": [
+        {
+          "kana": "ぁ",
+          "romaji": "a kecil",
+          "use": "Suara kecil a pada serapan atau ekspresi tertentu.",
+          "mnemonic": "あ versi kecil: bentuk sama, ukuran menyusut."
+        },
+        {
+          "kana": "ぃ",
+          "romaji": "i kecil",
+          "use": "Suara kecil i pada serapan atau ekspresi tertentu.",
+          "mnemonic": "い versi kecil: dua goresan dirapatkan."
+        },
+        {
+          "kana": "ぅ",
+          "romaji": "u kecil",
+          "use": "Suara kecil u pada serapan atau ekspresi tertentu.",
+          "mnemonic": "う versi kecil: lengkungnya menyusut."
+        },
+        {
+          "kana": "ぇ",
+          "romaji": "e kecil",
+          "use": "Suara kecil e pada serapan atau ekspresi tertentu.",
+          "mnemonic": "え versi kecil: ekor tetap, ukurannya mini."
+        },
+        {
+          "kana": "ぉ",
+          "romaji": "o kecil",
+          "use": "Suara kecil o pada serapan atau ekspresi tertentu.",
+          "mnemonic": "お versi kecil: lengkung dan titik menyusut."
+        }
+      ]
+    },
+    {
+      "id": "long-vowels",
+      "title": "Vokal panjang",
+      "description": "Vokal panjang merupakan urutan mora, bukan satu kana khusus.",
+      "items": [
+        {
+          "pattern": "a + a",
+          "writing": "あ + あ",
+          "example": "おかあさん",
+          "romaji": "okaasan",
+          "meaning": "ibu",
+          "rule": "Vokal a panjang umumnya ditulis dengan あ."
+        },
+        {
+          "pattern": "i + i",
+          "writing": "い + い",
+          "example": "おにいさん",
+          "romaji": "oniisan",
+          "meaning": "kakak laki-laki",
+          "rule": "Vokal i panjang umumnya ditulis dengan い."
+        },
+        {
+          "pattern": "u + u",
+          "writing": "う + う",
+          "example": "くうき",
+          "romaji": "kuuki",
+          "meaning": "udara",
+          "rule": "Vokal u panjang umumnya ditulis dengan う."
+        },
+        {
+          "pattern": "e + i",
+          "writing": "え + い",
+          "example": "せんせい",
+          "romaji": "sensei",
+          "meaning": "guru",
+          "rule": "Vokal e panjang sering ditulis dengan い."
+        },
+        {
+          "pattern": "e + e",
+          "writing": "え + え",
+          "example": "おねえさん",
+          "romaji": "oneesan",
+          "meaning": "kakak perempuan",
+          "rule": "Sebagian kata memakai え untuk memanjangkan e."
+        },
+        {
+          "pattern": "o + u",
+          "writing": "お + う",
+          "example": "こうこう",
+          "romaji": "koukou",
+          "meaning": "sekolah menengah atas",
+          "rule": "Vokal o panjang sering ditulis dengan う."
+        },
+        {
+          "pattern": "o + o",
+          "writing": "お + お",
+          "example": "おおきい",
+          "romaji": "ookii",
+          "meaning": "besar",
+          "rule": "Sebagian kata memakai お untuk memanjangkan o."
+        }
+      ]
+    }
+  ],
+  "specialReadings": [
+    {
+      "kana": "は",
+      "romaji": "ha / wa",
+      "rule": "は dibaca wa saat menjadi partikel topik."
+    },
+    {
+      "kana": "へ",
+      "romaji": "he / e",
+      "rule": "へ dibaca e saat menjadi partikel arah."
+    },
+    {
+      "kana": "を",
+      "romaji": "o (wo)",
+      "rule": "を umumnya diucapkan o dan menandai objek langsung."
+    },
+    {
+      "kana": "ん",
+      "romaji": "n",
+      "rule": "ん adalah mora tersendiri; bunyinya dapat menyesuaikan bunyi setelahnya."
+    }
+  ]
+}
