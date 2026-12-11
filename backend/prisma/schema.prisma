@@ -1,0 +1,466 @@
+// Prisma schema untuk Ekisha Backend
+// PostgreSQL dengan UUID primary keys dan timestamptz
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ==================== ENUMS ====================
+
+enum Role {
+  USER
+  ADMIN
+}
+
+enum UserStatus {
+  ACTIVE
+  SUSPENDED
+  BLOCKED
+}
+
+enum MateriType {
+  KANA
+  KANJI
+  KOSAKATA
+  TATA_BAHASA
+  SKENARIO
+}
+
+enum Level {
+  PEMULA
+  N5
+  N4
+  N3
+  N2
+  N1
+}
+
+enum Route {
+  MIDORI
+  AO
+  AKAI
+  KIIRO
+}
+
+enum Difficulty {
+  MUDAH
+  SEDANG
+  SULIT
+}
+
+enum SrsItemType {
+  FLASHCARD
+  KANJI
+  KOSAKATA
+  TATA_BAHASA
+}
+
+enum FlagSeverity {
+  RENDAH
+  SEDANG
+  TINGGI
+  KRITIS
+}
+
+enum FlagStatus {
+  BARU
+  DITINJAU
+  ABAIKAN
+  DIBLOKIR
+}
+
+enum BlockType {
+  IP
+  USER
+  EMAIL
+}
+
+enum AuditAction {
+  CREATE
+  UPDATE
+  DELETE
+  LOGIN
+  LOGOUT
+  BLOCK
+  UNBLOCK
+  ROLE_CHANGE
+  EXPORT
+  IMPORT
+}
+
+// ==================== USERS & AUTH ====================
+
+model User {
+  id              String      @id @default(uuid()) @db.Uuid
+  email           String      @unique
+  emailNormalized String      @unique @map("email_normalized")
+  name            String
+  passwordHash    String      @map("password_hash")
+  role            Role        @default(USER)
+  status          UserStatus  @default(ACTIVE)
+  level           Level       @default(PEMULA)
+  xp              Int         @default(0)
+  streak          Int         @default(0)
+  lastActiveDate  DateTime?   @map("last_active_date") @db.Date
+  onboardingComplete Boolean  @default(false) @map("onboarding_complete")
+  failedLoginAttempts Int     @default(0) @map("failed_login_attempts")
+  lockedUntil     DateTime?   @map("locked_until")
+  createdAt       DateTime    @default(now()) @map("created_at")
+  updatedAt       DateTime    @updatedAt @map("updated_at")
+
+  // Relations
+  refreshTokens   RefreshToken[]
+  progress        Progress[]
+  srsItems        SrsItem[]
+  userLencana     UserLencana[]
+  misiUser        MisiUser[]
+  catatanKesalahan CatatanKesalahan[]
+  auditLogs       AuditLog[]     @relation("AuditActor")
+  securityFlags   SecurityFlag[]
+  
+  @@index([emailNormalized])
+  @@index([createdAt])
+  @@index([role, status])
+  @@map("users")
+}
+
+model RefreshToken {
+  id          String    @id @default(uuid()) @db.Uuid
+  userId      String    @map("user_id") @db.Uuid
+  tokenHash   String    @unique @map("token_hash")
+  deviceInfo  Json?     @map("device_info")
+  ipAddress   String?   @map("ip_address")
+  expiresAt   DateTime  @map("expires_at")
+  createdAt   DateTime  @default(now()) @map("created_at")
+  
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  @@index([userId])
+  @@index([expiresAt])
+  @@map("refresh_tokens")
+}
+
+// ==================== PROGRESS & GAMIFICATION ====================
+
+model Progress {
+  id          String    @id @default(uuid()) @db.Uuid
+  userId      String    @map("user_id") @db.Uuid
+  materiId    String    @map("materi_id") @db.Uuid
+  xpEarned    Int       @default(0) @map("xp_earned")
+  completed   Boolean   @default(false)
+  completedAt DateTime? @map("completed_at")
+  createdAt   DateTime  @default(now()) @map("created_at")
+  updatedAt   DateTime  @updatedAt @map("updated_at")
+  
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  materi      Materi    @relation(fields: [materiId], references: [id], onDelete: Cascade)
+  
+  @@unique([userId, materiId])
+  @@index([userId])
+  @@index([materiId])
+  @@map("progress")
+}
+
+model SrsItem {
+  id            String      @id @default(uuid()) @db.Uuid
+  userId        String      @map("user_id") @db.Uuid
+  itemType      SrsItemType @map("item_type")
+  itemId        String      @map("item_id")
+  intervalDays  Float       @default(0) @map("interval_days")
+  repetitions   Int         @default(0)
+  easeFactor    Float       @default(2.5) @map("ease_factor")
+  lapses        Int         @default(0)
+  dueAt         DateTime    @map("due_at")
+  lastGrade     String?     @map("last_grade")
+  createdAt     DateTime    @default(now()) @map("created_at")
+  updatedAt     DateTime    @updatedAt @map("updated_at")
+  
+  user          User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  @@unique([userId, itemType, itemId])
+  @@index([userId, dueAt])
+  @@index([userId, itemType])
+  @@map("srs_items")
+}
+
+model Lencana {
+  id          String   @id @default(uuid()) @db.Uuid
+  code        String   @unique
+  title       String
+  description String
+  condition   String
+  threshold   Int
+  icon        String
+  createdAt   DateTime @default(now()) @map("created_at")
+  
+  users       UserLencana[]
+  
+  @@map("lencana")
+}
+
+model UserLencana {
+  id          String   @id @default(uuid()) @db.Uuid
+  userId      String   @map("user_id") @db.Uuid
+  lencanaId   String   @map("lencana_id") @db.Uuid
+  earnedAt    DateTime @default(now()) @map("earned_at")
+  
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  lencana     Lencana  @relation(fields: [lencanaId], references: [id], onDelete: Cascade)
+  
+  @@unique([userId, lencanaId])
+  @@index([userId])
+  @@map("user_lencana")
+}
+
+model Misi {
+  id          String   @id @default(uuid()) @db.Uuid
+  code        String   @unique
+  title       String
+  description String
+  target      Int
+  rewardXp    Int      @map("reward_xp")
+  active      Boolean  @default(true)
+  createdAt   DateTime @default(now()) @map("created_at")
+  
+  users       MisiUser[]
+  
+  @@map("misi")
+}
+
+model MisiUser {
+  id          String   @id @default(uuid()) @db.Uuid
+  userId      String   @map("user_id") @db.Uuid
+  misiId      String   @map("misi_id") @db.Uuid
+  progress    Int      @default(0)
+  completed   Boolean  @default(false)
+  claimed     Boolean  @default(false)
+  date        DateTime @db.Date
+  createdAt   DateTime @default(now()) @map("created_at")
+  
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  misi        Misi     @relation(fields: [misiId], references: [id], onDelete: Cascade)
+  
+  @@unique([userId, misiId, date])
+  @@index([userId, date])
+  @@map("misi_user")
+}
+
+model CatatanKesalahan {
+  id            String   @id @default(uuid()) @db.Uuid
+  userId        String   @map("user_id") @db.Uuid
+  itemType      String   @map("item_type")
+  itemId        String   @map("item_id")
+  itemText      String   @map("item_text")
+  correctAnswer String   @map("correct_answer")
+  userAnswer    String?  @map("user_answer")
+  note          String?
+  count         Int      @default(1)
+  lastAt        DateTime @map("last_at")
+  createdAt     DateTime @default(now()) @map("created_at")
+  
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  @@index([userId])
+  @@index([userId, itemType])
+  @@map("catatan_kesalahan")
+}
+
+// ==================== MATERI & KONTEN ====================
+
+model Materi {
+  id          String      @id @default(uuid()) @db.Uuid
+  code        String      @unique
+  title       String
+  japanese    String?
+  description String?
+  type        MateriType
+  level       Level
+  route       Route       @default(MIDORI)
+  duration    Int         @default(10)
+  content     Json?       @db.JsonB
+  orderIndex  Int         @default(0) @map("order_index")
+  active      Boolean     @default(true)
+  createdAt   DateTime    @default(now()) @map("created_at")
+  updatedAt   DateTime    @updatedAt @map("updated_at")
+  
+  // Relations
+  kosakata    Kosakata[]
+  kanji       Kanji[]
+  tataBahasa  TataBahasa[]
+  skenario    SkenarioPercakapan[]
+  soal        Soal[]
+  progress    Progress[]
+  
+  @@index([type, level])
+  @@index([active, orderIndex])
+  @@map("materi")
+}
+
+model Kosakata {
+  id          String   @id @default(uuid()) @db.Uuid
+  materiId    String   @map("materi_id") @db.Uuid
+  word        String
+  furigana    String?
+  romaji      String?
+  meaning     String
+  example     Json?    @db.JsonB
+  theme       String?
+  createdAt   DateTime @default(now()) @map("created_at")
+  
+  materi      Materi   @relation(fields: [materiId], references: [id], onDelete: Cascade)
+  
+  @@index([materiId])
+  @@index([theme])
+  @@map("kosakata")
+}
+
+model Kanji {
+  id          String   @id @default(uuid()) @db.Uuid
+  materiId    String?  @map("materi_id") @db.Uuid
+  character   String
+  onyomi      String[] @default([])
+  kunyomi     String[] @default([])
+  meaning     String[]
+  strokeCount Int      @map("stroke_count")
+  radical     Json?    @db.JsonB
+  examples    Json?    @db.JsonB
+  createdAt   DateTime @default(now()) @map("created_at")
+  
+  materi      Materi?  @relation(fields: [materiId], references: [id], onDelete: SetNull)
+  
+  @@index([materiId])
+  @@index([character])
+  @@map("kanji")
+}
+
+model TataBahasa {
+  id              String   @id @default(uuid()) @db.Uuid
+  materiId        String?  @map("materi_id") @db.Uuid
+  title           String
+  explanation     String
+  patterns        String[]
+  examples        Json?    @db.JsonB
+  commonMistakes  Json?    @map("common_mistakes") @db.JsonB
+  category        String?
+  createdAt       DateTime @default(now()) @map("created_at")
+  
+  materi          Materi?  @relation(fields: [materiId], references: [id], onDelete: SetNull)
+  
+  @@index([materiId])
+  @@index([category])
+  @@map("tata_bahasa")
+}
+
+model SkenarioPercakapan {
+  id          String   @id @default(uuid()) @db.Uuid
+  materiId    String?  @map("materi_id") @db.Uuid
+  title       String
+  location    String?
+  level       Level?
+  startNode   String   @map("start_node")
+  nodes       Json     @db.JsonB
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+  
+  materi      Materi?  @relation(fields: [materiId], references: [id], onDelete: SetNull)
+  
+  @@index([materiId])
+  @@map("skenario_percakapan")
+}
+
+model Soal {
+  id          String     @id @default(uuid()) @db.Uuid
+  materiId    String?    @map("materi_id") @db.Uuid
+  prompt      String
+  options     String[]
+  answer      Int
+  explanation String?
+  difficulty  Difficulty @default(MUDAH)
+  xp          Int        @default(5)
+  active      Boolean    @default(true)
+  createdAt   DateTime   @default(now()) @map("created_at")
+  updatedAt   DateTime   @updatedAt @map("updated_at")
+  
+  materi      Materi?    @relation(fields: [materiId], references: [id], onDelete: SetNull)
+  
+  @@index([materiId])
+  @@index([difficulty, active])
+  @@map("soal")
+}
+
+// ==================== PENGATURAN & ADMIN ====================
+
+model PengaturanWeb {
+  id          String   @id @default(uuid()) @db.Uuid
+  key         String   @unique
+  value       Json     @db.JsonB
+  updatedAt   DateTime @updatedAt @map("updated_at")
+  
+  @@map("pengaturan_web")
+}
+
+model AuditLog {
+  id          String      @id @default(uuid()) @db.Uuid
+  actorId     String?     @map("actor_id") @db.Uuid
+  action      AuditAction
+  targetType  String      @map("target_type")
+  targetId    String?     @map("target_id")
+  dataBefore  Json?       @map("data_before") @db.JsonB
+  dataAfter   Json?       @map("data_after") @db.JsonB
+  ipAddress   String?     @map("ip_address")
+  userAgent   String?     @map("user_agent")
+  createdAt   DateTime    @default(now()) @map("created_at")
+  
+  actor       User?       @relation("AuditActor", fields: [actorId], references: [id], onDelete: SetNull)
+  
+  @@index([actorId])
+  @@index([action])
+  @@index([createdAt])
+  @@index([targetType, targetId])
+  @@map("audit_logs")
+}
+
+// ==================== SECURITY ====================
+
+model SecurityFlag {
+  id          String       @id @default(uuid()) @db.Uuid
+  userId      String?      @map("user_id") @db.Uuid
+  ipAddress   String?      @map("ip_address")
+  endpoint    String
+  category    String
+  severity    FlagSeverity
+  inputSnippet Json        @map("input_snippet") @db.JsonB
+  status      FlagStatus   @default(BARU)
+  notes       String?
+  createdAt   DateTime     @default(now()) @map("created_at")
+  reviewedAt  DateTime?    @map("reviewed_at")
+  reviewedBy  String?      @map("reviewed_by") @db.Uuid
+  
+  user        User?        @relation(fields: [userId], references: [id], onDelete: SetNull)
+  
+  @@index([userId])
+  @@index([ipAddress])
+  @@index([category, severity])
+  @@index([status, createdAt])
+  @@map("security_flags")
+}
+
+model BlockedEntity {
+  id          String    @id @default(uuid()) @db.Uuid
+  type        BlockType
+  value       String
+  reason      String?
+  expiresAt   DateTime? @map("expires_at")
+  createdAt   DateTime  @default(now()) @map("created_at")
+  createdBy   String?   @map("created_by") @db.Uuid
+  
+  @@unique([type, value])
+  @@index([type])
+  @@index([expiresAt])
+  @@map("blocked_entities")
+}
